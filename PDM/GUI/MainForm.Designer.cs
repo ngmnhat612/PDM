@@ -116,9 +116,9 @@
             this.flowLayoutPanelMenu.Dock = System.Windows.Forms.DockStyle.Left;
             this.flowLayoutPanelMenu.FlowDirection = System.Windows.Forms.FlowDirection.TopDown;
             this.flowLayoutPanelMenu.Location = new System.Drawing.Point(0, 0);
-            this.flowLayoutPanelMenu.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
+            this.flowLayoutPanelMenu.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
             this.flowLayoutPanelMenu.Name = "flowLayoutPanelMenu";
-            this.flowLayoutPanelMenu.Size = new System.Drawing.Size(251, 673);
+            this.flowLayoutPanelMenu.Size = new System.Drawing.Size(188, 547);
             this.flowLayoutPanelMenu.TabIndex = 8;
             // 
             // picturePDM
@@ -126,10 +126,10 @@
             this.picturePDM.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
             this.picturePDM.Cursor = System.Windows.Forms.Cursors.Hand;
             this.picturePDM.Image = ((System.Drawing.Image)(resources.GetObject("picturePDM.Image")));
-            this.picturePDM.Location = new System.Drawing.Point(3, 2);
-            this.picturePDM.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
+            this.picturePDM.Location = new System.Drawing.Point(2, 2);
+            this.picturePDM.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
             this.picturePDM.Name = "picturePDM";
-            this.picturePDM.Size = new System.Drawing.Size(245, 80);
+            this.picturePDM.Size = new System.Drawing.Size(184, 65);
             this.picturePDM.SizeMode = System.Windows.Forms.PictureBoxSizeMode.CenterImage;
             this.picturePDM.TabIndex = 0;
             this.picturePDM.TabStop = false;
@@ -138,10 +138,10 @@
             // buttonMoi
             // 
             this.buttonMoi.Font = new System.Drawing.Font("Roboto Black", 10.2F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.buttonMoi.Location = new System.Drawing.Point(3, 86);
-            this.buttonMoi.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
+            this.buttonMoi.Location = new System.Drawing.Point(2, 71);
+            this.buttonMoi.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
             this.buttonMoi.Name = "buttonMoi";
-            this.buttonMoi.Size = new System.Drawing.Size(149, 50);
+            this.buttonMoi.Size = new System.Drawing.Size(112, 41);
             this.buttonMoi.TabIndex = 0;
             this.buttonMoi.Text = "+ Mới";
             this.buttonMoi.UseVisualStyleBackColor = true;
@@ -153,10 +153,10 @@
             this.flowLayoutPanelMoi.Controls.Add(this.buttonHoSoMoi);
             this.flowLayoutPanelMoi.Controls.Add(this.buttonTaiLieuMoi);
             this.flowLayoutPanelMoi.FlowDirection = System.Windows.Forms.FlowDirection.TopDown;
-            this.flowLayoutPanelMoi.Location = new System.Drawing.Point(3, 140);
-            this.flowLayoutPanelMoi.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
+            this.flowLayoutPanelMoi.Location = new System.Drawing.Point(2, 116);
+            this.flowLayoutPanelMoi.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
             this.flowLayoutPanelMoi.Name = "flowLayoutPanelMoi";
-            this.flowLayoutPanelMoi.Size = new System.Drawing.Size(245, 90);
+            this.flowLayoutPanelMoi.Size = new System.Drawing.Size(184, 73);
             this.flowLayoutPanelMoi.TabIndex = 8;
             this.flowLayoutPanelMoi.Visible = false;
             // 
@@ -167,7 +167,7 @@
             this.buttonDuAnMoi.Location = new System.Drawing.Point(0, 0);
             this.buttonDuAnMoi.Margin = new System.Windows.Forms.Padding(0);
             this.buttonDuAnMoi.Name = "buttonDuAnMoi";
-            this.buttonDuAnMoi.Size = new System.Drawing.Size(245, 30);
+            this.buttonDuAnMoi.Size = new System.Drawing.Size(184, 24);
             this.buttonDuAnMoi.TabIndex = 5;
             this.buttonDuAnMoi.Text = "Dự án mới";
             this.buttonDuAnMoi.UseVisualStyleBackColor = true;
@@ -177,10 +177,10 @@
             // 
             this.buttonHoSoMoi.FlatAppearance.BorderSize = 0;
             this.buttonHoSoMoi.Font = new System.Drawing.Font("Roboto", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.buttonHoSoMoi.Location = new System.Drawing.Point(0, 30);
+            this.buttonHoSoMoi.Location = new System.Drawing.Point(0, 24);
             this.buttonHoSoMoi.Margin = new System.Windows.Forms.Padding(0);
             this.buttonHoSoMoi.Name = "buttonHoSoMoi";
-            this.buttonHoSoMoi.Size = new System.Drawing.Size(245, 30);
+            this.buttonHoSoMoi.Size = new System.Drawing.Size(184, 24);
             this.buttonHoSoMoi.TabIndex = 6;
             this.buttonHoSoMoi.Text = "Hồ sơ mới";
             this.buttonHoSoMoi.UseVisualStyleBackColor = true;
@@ -190,10 +190,10 @@
             // 
             this.buttonTaiLieuMoi.FlatAppearance.BorderSize = 0;
             this.buttonTaiLieuMoi.Font = new System.Drawing.Font("Roboto", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.buttonTaiLieuMoi.Location = new System.Drawing.Point(0, 60);
+            this.buttonTaiLieuMoi.Location = new System.Drawing.Point(0, 48);
             this.buttonTaiLieuMoi.Margin = new System.Windows.Forms.Padding(0);
             this.buttonTaiLieuMoi.Name = "buttonTaiLieuMoi";
-            this.buttonTaiLieuMoi.Size = new System.Drawing.Size(245, 30);
+            this.buttonTaiLieuMoi.Size = new System.Drawing.Size(184, 24);
             this.buttonTaiLieuMoi.TabIndex = 7;
             this.buttonTaiLieuMoi.Text = "Tài liệu mới";
             this.buttonTaiLieuMoi.UseVisualStyleBackColor = true;
@@ -204,10 +204,10 @@
             this.buttonDanhMucDuAn.FlatAppearance.BorderSize = 0;
             this.buttonDanhMucDuAn.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.buttonDanhMucDuAn.Font = new System.Drawing.Font("Roboto", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.buttonDanhMucDuAn.Location = new System.Drawing.Point(0, 232);
+            this.buttonDanhMucDuAn.Location = new System.Drawing.Point(0, 191);
             this.buttonDanhMucDuAn.Margin = new System.Windows.Forms.Padding(0);
             this.buttonDanhMucDuAn.Name = "buttonDanhMucDuAn";
-            this.buttonDanhMucDuAn.Size = new System.Drawing.Size(251, 50);
+            this.buttonDanhMucDuAn.Size = new System.Drawing.Size(188, 41);
             this.buttonDanhMucDuAn.TabIndex = 0;
             this.buttonDanhMucDuAn.Text = "Danh mục dự án";
             this.buttonDanhMucDuAn.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
@@ -219,10 +219,10 @@
             this.buttonDanhMucHoSo.FlatAppearance.BorderSize = 0;
             this.buttonDanhMucHoSo.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.buttonDanhMucHoSo.Font = new System.Drawing.Font("Roboto", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.buttonDanhMucHoSo.Location = new System.Drawing.Point(0, 282);
+            this.buttonDanhMucHoSo.Location = new System.Drawing.Point(0, 232);
             this.buttonDanhMucHoSo.Margin = new System.Windows.Forms.Padding(0);
             this.buttonDanhMucHoSo.Name = "buttonDanhMucHoSo";
-            this.buttonDanhMucHoSo.Size = new System.Drawing.Size(251, 50);
+            this.buttonDanhMucHoSo.Size = new System.Drawing.Size(188, 41);
             this.buttonDanhMucHoSo.TabIndex = 10;
             this.buttonDanhMucHoSo.Text = "Danh mục hồ sơ";
             this.buttonDanhMucHoSo.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
@@ -234,10 +234,10 @@
             this.buttonDanhMucTaiLieu.FlatAppearance.BorderSize = 0;
             this.buttonDanhMucTaiLieu.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.buttonDanhMucTaiLieu.Font = new System.Drawing.Font("Roboto", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.buttonDanhMucTaiLieu.Location = new System.Drawing.Point(0, 332);
+            this.buttonDanhMucTaiLieu.Location = new System.Drawing.Point(0, 273);
             this.buttonDanhMucTaiLieu.Margin = new System.Windows.Forms.Padding(0);
             this.buttonDanhMucTaiLieu.Name = "buttonDanhMucTaiLieu";
-            this.buttonDanhMucTaiLieu.Size = new System.Drawing.Size(251, 50);
+            this.buttonDanhMucTaiLieu.Size = new System.Drawing.Size(188, 41);
             this.buttonDanhMucTaiLieu.TabIndex = 11;
             this.buttonDanhMucTaiLieu.Text = "Danh mục tài liệu";
             this.buttonDanhMucTaiLieu.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
@@ -249,8 +249,8 @@
             this.flowLayoutPanelPheDuyet.AutoSize = true;
             this.flowLayoutPanelPheDuyet.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(248)))), ((int)(((byte)(250)))), ((int)(((byte)(253)))));
             this.flowLayoutPanelPheDuyet.FlowDirection = System.Windows.Forms.FlowDirection.TopDown;
-            this.flowLayoutPanelPheDuyet.Location = new System.Drawing.Point(3, 384);
-            this.flowLayoutPanelPheDuyet.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
+            this.flowLayoutPanelPheDuyet.Location = new System.Drawing.Point(2, 316);
+            this.flowLayoutPanelPheDuyet.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
             this.flowLayoutPanelPheDuyet.Name = "flowLayoutPanelPheDuyet";
             this.flowLayoutPanelPheDuyet.Size = new System.Drawing.Size(0, 0);
             this.flowLayoutPanelPheDuyet.TabIndex = 14;
@@ -260,7 +260,7 @@
             // 
             this.flowLayoutPanelTLQTPD.AutoSize = true;
             this.flowLayoutPanelTLQTPD.FlowDirection = System.Windows.Forms.FlowDirection.TopDown;
-            this.flowLayoutPanelTLQTPD.Location = new System.Drawing.Point(0, 386);
+            this.flowLayoutPanelTLQTPD.Location = new System.Drawing.Point(0, 318);
             this.flowLayoutPanelTLQTPD.Margin = new System.Windows.Forms.Padding(0);
             this.flowLayoutPanelTLQTPD.Name = "flowLayoutPanelTLQTPD";
             this.flowLayoutPanelTLQTPD.Size = new System.Drawing.Size(0, 0);
@@ -272,10 +272,10 @@
             this.buttonPheDuyet.FlatAppearance.BorderSize = 0;
             this.buttonPheDuyet.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.buttonPheDuyet.Font = new System.Drawing.Font("Roboto", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.buttonPheDuyet.Location = new System.Drawing.Point(0, 386);
+            this.buttonPheDuyet.Location = new System.Drawing.Point(0, 318);
             this.buttonPheDuyet.Margin = new System.Windows.Forms.Padding(0);
             this.buttonPheDuyet.Name = "buttonPheDuyet";
-            this.buttonPheDuyet.Size = new System.Drawing.Size(251, 50);
+            this.buttonPheDuyet.Size = new System.Drawing.Size(188, 41);
             this.buttonPheDuyet.TabIndex = 12;
             this.buttonPheDuyet.Text = "Phê duyệt";
             this.buttonPheDuyet.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
@@ -287,10 +287,10 @@
             this.buttonTLQTPD.FlatAppearance.BorderSize = 0;
             this.buttonTLQTPD.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.buttonTLQTPD.Font = new System.Drawing.Font("Roboto", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.buttonTLQTPD.Location = new System.Drawing.Point(0, 436);
+            this.buttonTLQTPD.Location = new System.Drawing.Point(0, 359);
             this.buttonTLQTPD.Margin = new System.Windows.Forms.Padding(0);
             this.buttonTLQTPD.Name = "buttonTLQTPD";
-            this.buttonTLQTPD.Size = new System.Drawing.Size(251, 50);
+            this.buttonTLQTPD.Size = new System.Drawing.Size(188, 41);
             this.buttonTLQTPD.TabIndex = 16;
             this.buttonTLQTPD.Text = "Thiết lập quy trình phê duyệt";
             this.buttonTLQTPD.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
@@ -302,10 +302,10 @@
             this.buttonThietLapMa.FlatAppearance.BorderSize = 0;
             this.buttonThietLapMa.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.buttonThietLapMa.Font = new System.Drawing.Font("Roboto", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.buttonThietLapMa.Location = new System.Drawing.Point(0, 486);
+            this.buttonThietLapMa.Location = new System.Drawing.Point(0, 400);
             this.buttonThietLapMa.Margin = new System.Windows.Forms.Padding(0);
             this.buttonThietLapMa.Name = "buttonThietLapMa";
-            this.buttonThietLapMa.Size = new System.Drawing.Size(251, 50);
+            this.buttonThietLapMa.Size = new System.Drawing.Size(188, 41);
             this.buttonThietLapMa.TabIndex = 15;
             this.buttonThietLapMa.Text = "Thiết lập mã";
             this.buttonThietLapMa.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
@@ -317,10 +317,10 @@
             this.buttonQuanLyNguoiDung.FlatAppearance.BorderSize = 0;
             this.buttonQuanLyNguoiDung.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.buttonQuanLyNguoiDung.Font = new System.Drawing.Font("Roboto", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.buttonQuanLyNguoiDung.Location = new System.Drawing.Point(0, 536);
+            this.buttonQuanLyNguoiDung.Location = new System.Drawing.Point(0, 441);
             this.buttonQuanLyNguoiDung.Margin = new System.Windows.Forms.Padding(0);
             this.buttonQuanLyNguoiDung.Name = "buttonQuanLyNguoiDung";
-            this.buttonQuanLyNguoiDung.Size = new System.Drawing.Size(251, 50);
+            this.buttonQuanLyNguoiDung.Size = new System.Drawing.Size(188, 41);
             this.buttonQuanLyNguoiDung.TabIndex = 15;
             this.buttonQuanLyNguoiDung.Text = "Quản lý người dùng";
             this.buttonQuanLyNguoiDung.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
@@ -337,10 +337,10 @@
             this.panelTop.Controls.Add(this.textBoxSearch);
             this.panelTop.Controls.Add(this.pictureEmail);
             this.panelTop.Dock = System.Windows.Forms.DockStyle.Top;
-            this.panelTop.Location = new System.Drawing.Point(251, 0);
+            this.panelTop.Location = new System.Drawing.Point(188, 0);
             this.panelTop.Margin = new System.Windows.Forms.Padding(0);
             this.panelTop.Name = "panelTop";
-            this.panelTop.Size = new System.Drawing.Size(1010, 50);
+            this.panelTop.Size = new System.Drawing.Size(758, 41);
             this.panelTop.TabIndex = 1;
             // 
             // pictureBoLoc
@@ -348,10 +348,10 @@
             this.pictureBoLoc.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(233)))), ((int)(((byte)(238)))), ((int)(((byte)(246)))));
             this.pictureBoLoc.Cursor = System.Windows.Forms.Cursors.Hand;
             this.pictureBoLoc.Image = ((System.Drawing.Image)(resources.GetObject("pictureBoLoc.Image")));
-            this.pictureBoLoc.Location = new System.Drawing.Point(485, 11);
-            this.pictureBoLoc.Margin = new System.Windows.Forms.Padding(0, 11, 0, 11);
+            this.pictureBoLoc.Location = new System.Drawing.Point(364, 9);
+            this.pictureBoLoc.Margin = new System.Windows.Forms.Padding(0, 9, 0, 9);
             this.pictureBoLoc.Name = "pictureBoLoc";
-            this.pictureBoLoc.Size = new System.Drawing.Size(28, 28);
+            this.pictureBoLoc.Size = new System.Drawing.Size(21, 23);
             this.pictureBoLoc.SizeMode = System.Windows.Forms.PictureBoxSizeMode.StretchImage;
             this.pictureBoLoc.TabIndex = 24;
             this.pictureBoLoc.TabStop = false;
@@ -361,10 +361,10 @@
             // 
             this.pictureNguoiDung.Cursor = System.Windows.Forms.Cursors.Hand;
             this.pictureNguoiDung.Image = ((System.Drawing.Image)(resources.GetObject("pictureNguoiDung.Image")));
-            this.pictureNguoiDung.Location = new System.Drawing.Point(969, 7);
-            this.pictureNguoiDung.Margin = new System.Windows.Forms.Padding(0, 7, 8, 0);
+            this.pictureNguoiDung.Location = new System.Drawing.Point(727, 6);
+            this.pictureNguoiDung.Margin = new System.Windows.Forms.Padding(0, 6, 6, 0);
             this.pictureNguoiDung.Name = "pictureNguoiDung";
-            this.pictureNguoiDung.Size = new System.Drawing.Size(35, 34);
+            this.pictureNguoiDung.Size = new System.Drawing.Size(26, 28);
             this.pictureNguoiDung.SizeMode = System.Windows.Forms.PictureBoxSizeMode.StretchImage;
             this.pictureNguoiDung.TabIndex = 23;
             this.pictureNguoiDung.TabStop = false;
@@ -375,10 +375,10 @@
             this.pictureTimKiem.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(233)))), ((int)(((byte)(238)))), ((int)(((byte)(246)))));
             this.pictureTimKiem.Cursor = System.Windows.Forms.Cursors.Hand;
             this.pictureTimKiem.Image = ((System.Drawing.Image)(resources.GetObject("pictureTimKiem.Image")));
-            this.pictureTimKiem.Location = new System.Drawing.Point(8, 11);
-            this.pictureTimKiem.Margin = new System.Windows.Forms.Padding(8, 11, 0, 11);
+            this.pictureTimKiem.Location = new System.Drawing.Point(6, 9);
+            this.pictureTimKiem.Margin = new System.Windows.Forms.Padding(6, 9, 0, 9);
             this.pictureTimKiem.Name = "pictureTimKiem";
-            this.pictureTimKiem.Size = new System.Drawing.Size(28, 28);
+            this.pictureTimKiem.Size = new System.Drawing.Size(21, 23);
             this.pictureTimKiem.SizeMode = System.Windows.Forms.PictureBoxSizeMode.StretchImage;
             this.pictureTimKiem.TabIndex = 23;
             this.pictureTimKiem.TabStop = false;
@@ -387,10 +387,10 @@
             // 
             this.pictureThongBao.Cursor = System.Windows.Forms.Cursors.Hand;
             this.pictureThongBao.Image = ((System.Drawing.Image)(resources.GetObject("pictureThongBao.Image")));
-            this.pictureThongBao.Location = new System.Drawing.Point(925, 10);
-            this.pictureThongBao.Margin = new System.Windows.Forms.Padding(8, 10, 8, 10);
+            this.pictureThongBao.Location = new System.Drawing.Point(694, 8);
+            this.pictureThongBao.Margin = new System.Windows.Forms.Padding(6, 8, 6, 8);
             this.pictureThongBao.Name = "pictureThongBao";
-            this.pictureThongBao.Size = new System.Drawing.Size(35, 30);
+            this.pictureThongBao.Size = new System.Drawing.Size(26, 24);
             this.pictureThongBao.SizeMode = System.Windows.Forms.PictureBoxSizeMode.StretchImage;
             this.pictureThongBao.TabIndex = 23;
             this.pictureThongBao.TabStop = false;
@@ -401,20 +401,20 @@
             this.textBoxSearch.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(233)))), ((int)(((byte)(238)))), ((int)(((byte)(246)))));
             this.textBoxSearch.BorderStyle = System.Windows.Forms.BorderStyle.None;
             this.textBoxSearch.Font = new System.Drawing.Font("Roboto", 13.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.textBoxSearch.Location = new System.Drawing.Point(36, 11);
-            this.textBoxSearch.Margin = new System.Windows.Forms.Padding(0, 11, 0, 11);
+            this.textBoxSearch.Location = new System.Drawing.Point(27, 9);
+            this.textBoxSearch.Margin = new System.Windows.Forms.Padding(0, 9, 0, 9);
             this.textBoxSearch.Name = "textBoxSearch";
-            this.textBoxSearch.Size = new System.Drawing.Size(451, 28);
+            this.textBoxSearch.Size = new System.Drawing.Size(338, 23);
             this.textBoxSearch.TabIndex = 23;
             // 
             // pictureEmail
             // 
             this.pictureEmail.Cursor = System.Windows.Forms.Cursors.Hand;
             this.pictureEmail.Image = ((System.Drawing.Image)(resources.GetObject("pictureEmail.Image")));
-            this.pictureEmail.Location = new System.Drawing.Point(884, 7);
-            this.pictureEmail.Margin = new System.Windows.Forms.Padding(0, 7, 8, 0);
+            this.pictureEmail.Location = new System.Drawing.Point(663, 6);
+            this.pictureEmail.Margin = new System.Windows.Forms.Padding(0, 6, 6, 0);
             this.pictureEmail.Name = "pictureEmail";
-            this.pictureEmail.Size = new System.Drawing.Size(35, 34);
+            this.pictureEmail.Size = new System.Drawing.Size(26, 28);
             this.pictureEmail.SizeMode = System.Windows.Forms.PictureBoxSizeMode.StretchImage;
             this.pictureEmail.TabIndex = 23;
             this.pictureEmail.TabStop = false;
@@ -428,9 +428,9 @@
             this.panelMainForm.Controls.Add(this.flowLayoutPanelMenu);
             this.panelMainForm.Dock = System.Windows.Forms.DockStyle.Fill;
             this.panelMainForm.Location = new System.Drawing.Point(0, 0);
-            this.panelMainForm.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
+            this.panelMainForm.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
             this.panelMainForm.Name = "panelMainForm";
-            this.panelMainForm.Size = new System.Drawing.Size(1261, 673);
+            this.panelMainForm.Size = new System.Drawing.Size(946, 547);
             this.panelMainForm.TabIndex = 2;
             // 
             // panelMainParent
@@ -440,10 +440,10 @@
             this.panelMainParent.Controls.Add(this.panelBoLoc);
             this.panelMainParent.Controls.Add(this.panelMain);
             this.panelMainParent.Dock = System.Windows.Forms.DockStyle.Fill;
-            this.panelMainParent.Location = new System.Drawing.Point(251, 50);
-            this.panelMainParent.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
+            this.panelMainParent.Location = new System.Drawing.Point(188, 41);
+            this.panelMainParent.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
             this.panelMainParent.Name = "panelMainParent";
-            this.panelMainParent.Size = new System.Drawing.Size(1010, 623);
+            this.panelMainParent.Size = new System.Drawing.Size(758, 506);
             this.panelMainParent.TabIndex = 5;
             // 
             // panelThongBao
@@ -451,10 +451,10 @@
             this.panelThongBao.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
             this.panelThongBao.Controls.Add(this.tabControlThongBao);
             this.panelThongBao.Controls.Add(this.labelThongBao);
-            this.panelThongBao.Location = new System.Drawing.Point(8, 1);
-            this.panelThongBao.Margin = new System.Windows.Forms.Padding(11, 1, 0, 0);
+            this.panelThongBao.Location = new System.Drawing.Point(6, 1);
+            this.panelThongBao.Margin = new System.Windows.Forms.Padding(8, 1, 0, 0);
             this.panelThongBao.Name = "panelThongBao";
-            this.panelThongBao.Size = new System.Drawing.Size(953, 610);
+            this.panelThongBao.Size = new System.Drawing.Size(715, 496);
             this.panelThongBao.TabIndex = 2;
             this.panelThongBao.Visible = false;
             // 
@@ -464,22 +464,22 @@
             this.tabControlThongBao.Controls.Add(this.tabPageThongBaoChuaDoc);
             this.tabControlThongBao.Dock = System.Windows.Forms.DockStyle.Fill;
             this.tabControlThongBao.Font = new System.Drawing.Font("Roboto", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.tabControlThongBao.Location = new System.Drawing.Point(0, 25);
+            this.tabControlThongBao.Location = new System.Drawing.Point(0, 20);
             this.tabControlThongBao.Margin = new System.Windows.Forms.Padding(0);
             this.tabControlThongBao.Name = "tabControlThongBao";
             this.tabControlThongBao.SelectedIndex = 0;
-            this.tabControlThongBao.Size = new System.Drawing.Size(951, 583);
+            this.tabControlThongBao.Size = new System.Drawing.Size(713, 474);
             this.tabControlThongBao.SizeMode = System.Windows.Forms.TabSizeMode.Fixed;
             this.tabControlThongBao.TabIndex = 2;
             // 
             // tabPageTatCaThongBao
             // 
             this.tabPageTatCaThongBao.Controls.Add(this.dataGridViewTatCaThongBao);
-            this.tabPageTatCaThongBao.Location = new System.Drawing.Point(4, 27);
-            this.tabPageTatCaThongBao.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
+            this.tabPageTatCaThongBao.Location = new System.Drawing.Point(4, 23);
+            this.tabPageTatCaThongBao.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
             this.tabPageTatCaThongBao.Name = "tabPageTatCaThongBao";
-            this.tabPageTatCaThongBao.Padding = new System.Windows.Forms.Padding(3, 2, 3, 2);
-            this.tabPageTatCaThongBao.Size = new System.Drawing.Size(943, 552);
+            this.tabPageTatCaThongBao.Padding = new System.Windows.Forms.Padding(2, 2, 2, 2);
+            this.tabPageTatCaThongBao.Size = new System.Drawing.Size(705, 447);
             this.tabPageTatCaThongBao.TabIndex = 0;
             this.tabPageTatCaThongBao.Text = "Tất cả";
             this.tabPageTatCaThongBao.UseVisualStyleBackColor = true;
@@ -506,12 +506,11 @@
             this.dataGridViewTatCaThongBao.DefaultCellStyle = dataGridViewCellStyle1;
             this.dataGridViewTatCaThongBao.Dock = System.Windows.Forms.DockStyle.Fill;
             this.dataGridViewTatCaThongBao.GridColor = System.Drawing.SystemColors.Control;
-            this.dataGridViewTatCaThongBao.Location = new System.Drawing.Point(3, 2);
-            this.dataGridViewTatCaThongBao.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
+            this.dataGridViewTatCaThongBao.Location = new System.Drawing.Point(2, 2);
             this.dataGridViewTatCaThongBao.Name = "dataGridViewTatCaThongBao";
             this.dataGridViewTatCaThongBao.RowHeadersVisible = false;
             this.dataGridViewTatCaThongBao.RowHeadersWidth = 100;
-            this.dataGridViewTatCaThongBao.Size = new System.Drawing.Size(937, 548);
+            this.dataGridViewTatCaThongBao.Size = new System.Drawing.Size(701, 443);
             this.dataGridViewTatCaThongBao.TabIndex = 0;
             // 
             // ColumnTieuDe
@@ -550,11 +549,11 @@
             // tabPageThongBaoChuaDoc
             // 
             this.tabPageThongBaoChuaDoc.Controls.Add(this.dataGridViewThongBaoChuaDoc);
-            this.tabPageThongBaoChuaDoc.Location = new System.Drawing.Point(4, 27);
-            this.tabPageThongBaoChuaDoc.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
+            this.tabPageThongBaoChuaDoc.Location = new System.Drawing.Point(4, 23);
+            this.tabPageThongBaoChuaDoc.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
             this.tabPageThongBaoChuaDoc.Name = "tabPageThongBaoChuaDoc";
-            this.tabPageThongBaoChuaDoc.Padding = new System.Windows.Forms.Padding(3, 2, 3, 2);
-            this.tabPageThongBaoChuaDoc.Size = new System.Drawing.Size(943, 552);
+            this.tabPageThongBaoChuaDoc.Padding = new System.Windows.Forms.Padding(2, 2, 2, 2);
+            this.tabPageThongBaoChuaDoc.Size = new System.Drawing.Size(705, 447);
             this.tabPageThongBaoChuaDoc.TabIndex = 1;
             this.tabPageThongBaoChuaDoc.Text = "Chưa đọc";
             this.tabPageThongBaoChuaDoc.UseVisualStyleBackColor = true;
@@ -583,12 +582,11 @@
             this.dataGridViewThongBaoChuaDoc.DefaultCellStyle = dataGridViewCellStyle2;
             this.dataGridViewThongBaoChuaDoc.Dock = System.Windows.Forms.DockStyle.Fill;
             this.dataGridViewThongBaoChuaDoc.GridColor = System.Drawing.SystemColors.Control;
-            this.dataGridViewThongBaoChuaDoc.Location = new System.Drawing.Point(3, 2);
-            this.dataGridViewThongBaoChuaDoc.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
+            this.dataGridViewThongBaoChuaDoc.Location = new System.Drawing.Point(2, 2);
             this.dataGridViewThongBaoChuaDoc.Name = "dataGridViewThongBaoChuaDoc";
             this.dataGridViewThongBaoChuaDoc.RowHeadersVisible = false;
             this.dataGridViewThongBaoChuaDoc.RowHeadersWidth = 100;
-            this.dataGridViewThongBaoChuaDoc.Size = new System.Drawing.Size(937, 548);
+            this.dataGridViewThongBaoChuaDoc.Size = new System.Drawing.Size(701, 443);
             this.dataGridViewThongBaoChuaDoc.TabIndex = 1;
             this.dataGridViewThongBaoChuaDoc.CellValueChanged += new System.Windows.Forms.DataGridViewCellEventHandler(this.dataGridViewThongBaoChuaDoc_CellValueChanged);
             this.dataGridViewThongBaoChuaDoc.CurrentCellDirtyStateChanged += new System.EventHandler(this.dataGridViewThongBaoChuaDoc_CurrentCellDirtyStateChanged);
@@ -650,7 +648,7 @@
             this.labelThongBao.Location = new System.Drawing.Point(0, 0);
             this.labelThongBao.Margin = new System.Windows.Forms.Padding(0);
             this.labelThongBao.Name = "labelThongBao";
-            this.labelThongBao.Size = new System.Drawing.Size(951, 25);
+            this.labelThongBao.Size = new System.Drawing.Size(713, 20);
             this.labelThongBao.TabIndex = 1;
             this.labelThongBao.Text = "Thông báo";
             this.labelThongBao.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
@@ -660,10 +658,10 @@
             this.flowLayoutPanelNguoiDung.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
             this.flowLayoutPanelNguoiDung.Controls.Add(this.buttonHoSo);
             this.flowLayoutPanelNguoiDung.Controls.Add(this.buttonDangXuat);
-            this.flowLayoutPanelNguoiDung.Location = new System.Drawing.Point(804, 0);
+            this.flowLayoutPanelNguoiDung.Location = new System.Drawing.Point(603, 0);
             this.flowLayoutPanelNguoiDung.Margin = new System.Windows.Forms.Padding(0, 1, 0, 0);
             this.flowLayoutPanelNguoiDung.Name = "flowLayoutPanelNguoiDung";
-            this.flowLayoutPanelNguoiDung.Size = new System.Drawing.Size(199, 100);
+            this.flowLayoutPanelNguoiDung.Size = new System.Drawing.Size(150, 82);
             this.flowLayoutPanelNguoiDung.TabIndex = 3;
             this.flowLayoutPanelNguoiDung.Visible = false;
             // 
@@ -675,7 +673,7 @@
             this.buttonHoSo.Location = new System.Drawing.Point(0, 0);
             this.buttonHoSo.Margin = new System.Windows.Forms.Padding(0);
             this.buttonHoSo.Name = "buttonHoSo";
-            this.buttonHoSo.Size = new System.Drawing.Size(200, 50);
+            this.buttonHoSo.Size = new System.Drawing.Size(150, 41);
             this.buttonHoSo.TabIndex = 17;
             this.buttonHoSo.Text = "Hồ sơ của bạn";
             this.buttonHoSo.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
@@ -687,10 +685,10 @@
             this.buttonDangXuat.FlatAppearance.BorderSize = 0;
             this.buttonDangXuat.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.buttonDangXuat.Font = new System.Drawing.Font("Roboto", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.buttonDangXuat.Location = new System.Drawing.Point(0, 50);
+            this.buttonDangXuat.Location = new System.Drawing.Point(0, 41);
             this.buttonDangXuat.Margin = new System.Windows.Forms.Padding(0);
             this.buttonDangXuat.Name = "buttonDangXuat";
-            this.buttonDangXuat.Size = new System.Drawing.Size(200, 50);
+            this.buttonDangXuat.Size = new System.Drawing.Size(150, 41);
             this.buttonDangXuat.TabIndex = 18;
             this.buttonDangXuat.Text = "Đăng xuất";
             this.buttonDangXuat.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
@@ -700,10 +698,10 @@
             // panelBoLoc
             // 
             this.panelBoLoc.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
-            this.panelBoLoc.Location = new System.Drawing.Point(8, 1);
+            this.panelBoLoc.Location = new System.Drawing.Point(6, 1);
             this.panelBoLoc.Margin = new System.Windows.Forms.Padding(0, 1, 0, 0);
             this.panelBoLoc.Name = "panelBoLoc";
-            this.panelBoLoc.Size = new System.Drawing.Size(506, 192);
+            this.panelBoLoc.Size = new System.Drawing.Size(380, 156);
             this.panelBoLoc.TabIndex = 4;
             this.panelBoLoc.Visible = false;
             // 
@@ -711,22 +709,22 @@
             // 
             this.panelMain.Dock = System.Windows.Forms.DockStyle.Fill;
             this.panelMain.Location = new System.Drawing.Point(0, 0);
-            this.panelMain.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
+            this.panelMain.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
             this.panelMain.Name = "panelMain";
-            this.panelMain.Size = new System.Drawing.Size(1010, 623);
+            this.panelMain.Size = new System.Drawing.Size(758, 506);
             this.panelMain.TabIndex = 9;
             // 
             // MainForm
             // 
-            this.AutoScaleDimensions = new System.Drawing.SizeF(8F, 16F);
+            this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.AutoSize = true;
             this.AutoValidate = System.Windows.Forms.AutoValidate.EnableAllowFocusChange;
-            this.ClientSize = new System.Drawing.Size(1261, 673);
+            this.ClientSize = new System.Drawing.Size(946, 547);
             this.Controls.Add(this.panelMainForm);
             this.FormBorderStyle = System.Windows.Forms.FormBorderStyle.FixedSingle;
             this.Icon = ((System.Drawing.Icon)(resources.GetObject("$this.Icon")));
-            this.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
+            this.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
             this.MaximizeBox = false;
             this.Name = "MainForm";
             this.Text = "PDM";
