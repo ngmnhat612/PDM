@@ -24,10 +24,10 @@ namespace PDM.DAL
                     recordTypes.Add(new RecordType
                     {
                         RecordTypeID = (int)dr["RecordTypeID"],
-                        ApprovalWorkflowName = dr["ApprovalWorkflowName"]?.ToString(),
                         RecordTypeCode = dr["RecordTypeCode"].ToString(),
                         RecordTypeName = dr["RecordTypeName"].ToString(),
                         RecordTypeStatus = dr["RecordTypeStatus"].ToString(),
+                        ApprovalWorkflowName = dr["ApprovalWorkflowName"]?.ToString(),
                         RecordTypeDescription = dr["RecordTypeDescription"]?.ToString()
                     });
                 }

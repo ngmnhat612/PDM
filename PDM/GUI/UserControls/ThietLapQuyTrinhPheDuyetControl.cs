@@ -21,8 +21,10 @@ namespace PDM
         // CONTROLLOAD
         private void ThietLapQuyTrinhPheDuyetControl_Load(object sender, EventArgs e)
         {
-            ColumnLuongPheDuyet.Items.AddRange("Đang hoạt động", "Ngừng hoạt động");
+            ColumnLuongPheDuyet.Items.AddRange("Phê duyệt Hồ sơ");
+            ColumnLuongPheDuyet1.Items.AddRange("Phê duyệt Tài liệu");
             LoadRecordTypesToDataGridView();
+            LoadDocumentTypesToDataGridView();
         }
 
         // Phương thức
@@ -36,12 +38,29 @@ namespace PDM
                 dataGridViewLoaiHoSo.Rows.Add(
                     rt.RecordTypeCode,
                     rt.RecordTypeName,
-                    rt.ApprovalWorkflowName,
                     rt.RecordTypeStatus,
+                    rt.ApprovalWorkflowName,
                     rt.RecordTypeDescription
                 );
             }
         }
+        private void LoadDocumentTypesToDataGridView()
+        {
+            dataGridViewLoaiTaiLieu.Rows.Clear();
+            var documentTypes = DocumentTypeBLL.GetAllDocumentTypes();
+
+            foreach (var dt in documentTypes)
+            {
+                dataGridViewLoaiTaiLieu.Rows.Add(
+                    dt.DocumentTypeCode,
+                    dt.DocumentTypeName,
+                    dt.DocumentTypeStatus,
+                    dt.ApprovalWorkflowName,
+                    dt.DocumentTypeDescription
+                );
+            }
+        }
+
 
 
     }
