@@ -70,5 +70,21 @@ namespace PDM.DAL
 
             return profile;
         }
+        /// <summary>
+        /// Cập nhật tên người dùng
+        /// </summary>
+        public static bool UpdateUserName(int userID, string newUserName)
+        {
+            using (SqlConnection con = Database.GetConnection())
+            using (SqlCommand cmd = new SqlCommand("sp_UpdateUserInfo", con))
+            {
+                cmd.CommandType = CommandType.StoredProcedure;
+                cmd.Parameters.AddWithValue("@UserID", userID);
+                cmd.Parameters.AddWithValue("@UserName", newUserName);
+                con.Open();
+                int rowsAffected = cmd.ExecuteNonQuery();
+                return rowsAffected > 0;
+            }
+        }
     }
 }

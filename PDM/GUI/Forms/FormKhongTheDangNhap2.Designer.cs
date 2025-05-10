@@ -30,14 +30,14 @@
         {
             System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(FormKhongTheDangNhap2));
             this.panelMain = new System.Windows.Forms.Panel();
+            this.button1 = new System.Windows.Forms.Button();
             this.labelThongBaoLoi = new System.Windows.Forms.Label();
             this.labelNhapMaXacNhan = new System.Windows.Forms.Label();
             this.buttonQuayLai = new System.Windows.Forms.Button();
-            this.buttonGuiMa = new System.Windows.Forms.Button();
+            this.buttonXacNhan = new System.Windows.Forms.Button();
             this.panelEmail = new System.Windows.Forms.Panel();
             this.textBoxMaXacNhan = new System.Windows.Forms.TextBox();
             this.pictureBoxKhongTheDangNhap = new System.Windows.Forms.PictureBox();
-            this.button1 = new System.Windows.Forms.Button();
             this.panelMain.SuspendLayout();
             this.panelEmail.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.pictureBoxKhongTheDangNhap)).BeginInit();
@@ -49,7 +49,7 @@
             this.panelMain.Controls.Add(this.labelThongBaoLoi);
             this.panelMain.Controls.Add(this.labelNhapMaXacNhan);
             this.panelMain.Controls.Add(this.buttonQuayLai);
-            this.panelMain.Controls.Add(this.buttonGuiMa);
+            this.panelMain.Controls.Add(this.buttonXacNhan);
             this.panelMain.Controls.Add(this.panelEmail);
             this.panelMain.Controls.Add(this.pictureBoxKhongTheDangNhap);
             this.panelMain.Dock = System.Windows.Forms.DockStyle.Fill;
@@ -58,6 +58,19 @@
             this.panelMain.Name = "panelMain";
             this.panelMain.Size = new System.Drawing.Size(434, 561);
             this.panelMain.TabIndex = 6;
+            // 
+            // button1
+            // 
+            this.button1.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(190)))), ((int)(((byte)(185)))), ((int)(((byte)(185)))));
+            this.button1.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.button1.ForeColor = System.Drawing.Color.DimGray;
+            this.button1.Location = new System.Drawing.Point(92, 436);
+            this.button1.Name = "button1";
+            this.button1.Size = new System.Drawing.Size(250, 50);
+            this.button1.TabIndex = 14;
+            this.button1.Text = "GỬI LẠI MÃ";
+            this.button1.UseVisualStyleBackColor = false;
+            this.button1.Click += new System.EventHandler(this.button1_Click);
             // 
             // labelThongBaoLoi
             // 
@@ -72,11 +85,11 @@
             // labelNhapMaXacNhan
             // 
             this.labelNhapMaXacNhan.AutoSize = true;
-            this.labelNhapMaXacNhan.Font = new System.Drawing.Font("Roboto Black", 12F, System.Drawing.FontStyle.Bold);
+            this.labelNhapMaXacNhan.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Bold);
             this.labelNhapMaXacNhan.Location = new System.Drawing.Point(135, 184);
             this.labelNhapMaXacNhan.Margin = new System.Windows.Forms.Padding(135, 10, 0, 0);
             this.labelNhapMaXacNhan.Name = "labelNhapMaXacNhan";
-            this.labelNhapMaXacNhan.Size = new System.Drawing.Size(165, 19);
+            this.labelNhapMaXacNhan.Size = new System.Drawing.Size(183, 20);
             this.labelNhapMaXacNhan.TabIndex = 11;
             this.labelNhapMaXacNhan.Text = "NHẬP MÃ XÁC NHẬN";
             this.labelNhapMaXacNhan.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
@@ -87,7 +100,7 @@
             this.buttonQuayLai.Dock = System.Windows.Forms.DockStyle.Bottom;
             this.buttonQuayLai.FlatAppearance.BorderSize = 0;
             this.buttonQuayLai.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.buttonQuayLai.Font = new System.Drawing.Font("Roboto Light", 11.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.buttonQuayLai.Font = new System.Drawing.Font("Microsoft Sans Serif", 11.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.buttonQuayLai.Location = new System.Drawing.Point(0, 531);
             this.buttonQuayLai.Margin = new System.Windows.Forms.Padding(0);
             this.buttonQuayLai.Name = "buttonQuayLai";
@@ -95,18 +108,20 @@
             this.buttonQuayLai.TabIndex = 8;
             this.buttonQuayLai.Text = "Quay lại";
             this.buttonQuayLai.UseVisualStyleBackColor = false;
+            this.buttonQuayLai.Click += new System.EventHandler(this.buttonQuayLai_Click);
             // 
-            // buttonGuiMa
+            // buttonXacNhan
             // 
-            this.buttonGuiMa.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(112)))), ((int)(((byte)(141)))), ((int)(((byte)(160)))));
-            this.buttonGuiMa.Font = new System.Drawing.Font("Roboto Black", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.buttonGuiMa.ForeColor = System.Drawing.Color.White;
-            this.buttonGuiMa.Location = new System.Drawing.Point(92, 380);
-            this.buttonGuiMa.Name = "buttonGuiMa";
-            this.buttonGuiMa.Size = new System.Drawing.Size(250, 50);
-            this.buttonGuiMa.TabIndex = 7;
-            this.buttonGuiMa.Text = "XÁC NHẬN";
-            this.buttonGuiMa.UseVisualStyleBackColor = false;
+            this.buttonXacNhan.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(112)))), ((int)(((byte)(141)))), ((int)(((byte)(160)))));
+            this.buttonXacNhan.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.buttonXacNhan.ForeColor = System.Drawing.Color.White;
+            this.buttonXacNhan.Location = new System.Drawing.Point(92, 380);
+            this.buttonXacNhan.Name = "buttonXacNhan";
+            this.buttonXacNhan.Size = new System.Drawing.Size(250, 50);
+            this.buttonXacNhan.TabIndex = 7;
+            this.buttonXacNhan.Text = "XÁC NHẬN";
+            this.buttonXacNhan.UseVisualStyleBackColor = false;
+            this.buttonXacNhan.Click += new System.EventHandler(this.buttonGuiMa_Click);
             // 
             // panelEmail
             // 
@@ -122,14 +137,16 @@
             // 
             this.textBoxMaXacNhan.BackColor = System.Drawing.Color.Gainsboro;
             this.textBoxMaXacNhan.BorderStyle = System.Windows.Forms.BorderStyle.None;
-            this.textBoxMaXacNhan.Font = new System.Drawing.Font("Roboto", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.textBoxMaXacNhan.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.textBoxMaXacNhan.ForeColor = System.Drawing.Color.Gray;
             this.textBoxMaXacNhan.Location = new System.Drawing.Point(11, 15);
             this.textBoxMaXacNhan.Margin = new System.Windows.Forms.Padding(15);
             this.textBoxMaXacNhan.Name = "textBoxMaXacNhan";
-            this.textBoxMaXacNhan.Size = new System.Drawing.Size(224, 20);
+            this.textBoxMaXacNhan.Size = new System.Drawing.Size(224, 19);
             this.textBoxMaXacNhan.TabIndex = 2;
             this.textBoxMaXacNhan.Text = "Mã xác nhận";
+            this.textBoxMaXacNhan.Enter += new System.EventHandler(this.textBoxMaXacNhan_Enter);
+            this.textBoxMaXacNhan.Leave += new System.EventHandler(this.textBoxMaXacNhan_Leave);
             // 
             // pictureBoxKhongTheDangNhap
             // 
@@ -141,18 +158,6 @@
             this.pictureBoxKhongTheDangNhap.SizeMode = System.Windows.Forms.PictureBoxSizeMode.StretchImage;
             this.pictureBoxKhongTheDangNhap.TabIndex = 0;
             this.pictureBoxKhongTheDangNhap.TabStop = false;
-            // 
-            // button1
-            // 
-            this.button1.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(190)))), ((int)(((byte)(185)))), ((int)(((byte)(185)))));
-            this.button1.Font = new System.Drawing.Font("Roboto Black", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.button1.ForeColor = System.Drawing.Color.DimGray;
-            this.button1.Location = new System.Drawing.Point(92, 436);
-            this.button1.Name = "button1";
-            this.button1.Size = new System.Drawing.Size(250, 50);
-            this.button1.TabIndex = 14;
-            this.button1.Text = "GỬI LẠI MÃ";
-            this.button1.UseVisualStyleBackColor = false;
             // 
             // FormKhongTheDangNhap2
             // 
@@ -178,7 +183,7 @@
         private System.Windows.Forms.Label labelThongBaoLoi;
         private System.Windows.Forms.Label labelNhapMaXacNhan;
         private System.Windows.Forms.Button buttonQuayLai;
-        private System.Windows.Forms.Button buttonGuiMa;
+        private System.Windows.Forms.Button buttonXacNhan;
         private System.Windows.Forms.Panel panelEmail;
         private System.Windows.Forms.TextBox textBoxMaXacNhan;
         private System.Windows.Forms.PictureBox pictureBoxKhongTheDangNhap;

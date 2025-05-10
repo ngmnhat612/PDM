@@ -27,5 +27,12 @@ namespace PDM.BLL
         {
             return UserDAL.GetUserProfile(userID);
         }
+        /// <summary>
+        /// Cập nhật tên người dùng
+        /// </summary>
+        public static bool UpdateUserName(int userID, string newUserName)
+        {
+            return UserDAL.UpdateUserName(userID, newUserName);
+        }
     }
 }
