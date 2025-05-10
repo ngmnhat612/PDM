@@ -86,6 +86,7 @@
     <Compile Include="BLL\NotificationBLL.cs" />
     <Compile Include="BLL\ProjectBLL.cs" />
     <Compile Include="BLL\RecordBLL.cs" />
+    <Compile Include="BLL\RecordTypeBLL.cs" />
     <Compile Include="BLL\SecurityHelper.cs" />
     <Compile Include="BLL\UserBLL.cs" />
     <Compile Include="DAL\Database.cs" />
@@ -93,6 +94,7 @@
     <Compile Include="DAL\NotificationDAL.cs" />
     <Compile Include="DAL\ProjectDAL.cs" />
     <Compile Include="DAL\RecordDAL.cs" />
+    <Compile Include="DAL\RecordTypeDAL.cs" />
     <Compile Include="DAL\UserDAL.cs" />
     <Compile Include="DTO\Approval.cs" />
     <Compile Include="DTO\ApprovalStep.cs" />
