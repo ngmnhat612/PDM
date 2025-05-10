@@ -66,5 +66,12 @@ namespace PDM
                 textBoxMatKhau.Clear();
             }
         }
+
+        private void linkLabelKhongTheDangNhap_LinkClicked(object sender, LinkLabelLinkClickedEventArgs e)
+        {
+            this.Hide();
+            FormKhongTheDangNhap1 formKhongTheDangNhap = new FormKhongTheDangNhap1();
+            formKhongTheDangNhap.ShowDialog();
+        }
     }
 }

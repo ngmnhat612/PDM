@@ -50,12 +50,12 @@
             // 
             this.textBoxEmail.BackColor = System.Drawing.Color.Gainsboro;
             this.textBoxEmail.BorderStyle = System.Windows.Forms.BorderStyle.None;
-            this.textBoxEmail.Font = new System.Drawing.Font("Roboto", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.textBoxEmail.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.textBoxEmail.ForeColor = System.Drawing.Color.Gray;
             this.textBoxEmail.Location = new System.Drawing.Point(11, 15);
             this.textBoxEmail.Margin = new System.Windows.Forms.Padding(15);
             this.textBoxEmail.Name = "textBoxEmail";
-            this.textBoxEmail.Size = new System.Drawing.Size(224, 20);
+            this.textBoxEmail.Size = new System.Drawing.Size(224, 19);
             this.textBoxEmail.TabIndex = 2;
             this.textBoxEmail.Text = "Email";
             // 
@@ -99,23 +99,24 @@
             // linkLabelKhongTheDangNhap
             // 
             this.linkLabelKhongTheDangNhap.AutoSize = true;
-            this.linkLabelKhongTheDangNhap.Font = new System.Drawing.Font("Roboto Light", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.linkLabelKhongTheDangNhap.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.linkLabelKhongTheDangNhap.LinkBehavior = System.Windows.Forms.LinkBehavior.HoverUnderline;
             this.linkLabelKhongTheDangNhap.LinkColor = System.Drawing.Color.FromArgb(((int)(((byte)(65)))), ((int)(((byte)(83)))), ((int)(((byte)(103)))));
             this.linkLabelKhongTheDangNhap.Location = new System.Drawing.Point(131, 461);
             this.linkLabelKhongTheDangNhap.Margin = new System.Windows.Forms.Padding(131, 10, 131, 0);
             this.linkLabelKhongTheDangNhap.Name = "linkLabelKhongTheDangNhap";
-            this.linkLabelKhongTheDangNhap.Size = new System.Drawing.Size(172, 19);
+            this.linkLabelKhongTheDangNhap.Size = new System.Drawing.Size(175, 20);
             this.linkLabelKhongTheDangNhap.TabIndex = 8;
             this.linkLabelKhongTheDangNhap.TabStop = true;
             this.linkLabelKhongTheDangNhap.Text = "Không thể đăng nhập ?";
             this.linkLabelKhongTheDangNhap.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
             this.linkLabelKhongTheDangNhap.VisitedLinkColor = System.Drawing.Color.FromArgb(((int)(((byte)(65)))), ((int)(((byte)(83)))), ((int)(((byte)(103)))));
+            this.linkLabelKhongTheDangNhap.LinkClicked += new System.Windows.Forms.LinkLabelLinkClickedEventHandler(this.linkLabelKhongTheDangNhap_LinkClicked);
             // 
             // buttonDangNhap
             // 
             this.buttonDangNhap.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(112)))), ((int)(((byte)(141)))), ((int)(((byte)(160)))));
-            this.buttonDangNhap.Font = new System.Drawing.Font("Roboto Black", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.buttonDangNhap.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.buttonDangNhap.ForeColor = System.Drawing.Color.White;
             this.buttonDangNhap.Location = new System.Drawing.Point(92, 398);
             this.buttonDangNhap.Name = "buttonDangNhap";
@@ -140,12 +141,12 @@
             // 
             this.textBoxMatKhau.BackColor = System.Drawing.Color.Gainsboro;
             this.textBoxMatKhau.BorderStyle = System.Windows.Forms.BorderStyle.None;
-            this.textBoxMatKhau.Font = new System.Drawing.Font("Roboto", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.textBoxMatKhau.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.textBoxMatKhau.ForeColor = System.Drawing.Color.Gray;
             this.textBoxMatKhau.Location = new System.Drawing.Point(11, 15);
             this.textBoxMatKhau.Margin = new System.Windows.Forms.Padding(15);
             this.textBoxMatKhau.Name = "textBoxMatKhau";
-            this.textBoxMatKhau.Size = new System.Drawing.Size(224, 20);
+            this.textBoxMatKhau.Size = new System.Drawing.Size(224, 19);
             this.textBoxMatKhau.TabIndex = 2;
             this.textBoxMatKhau.Text = "Mật khẩu";
             this.textBoxMatKhau.UseSystemPasswordChar = true;
@@ -174,11 +175,11 @@
             // 
             // FormDangNhap
             // 
-            this.AutoScaleDimensions = new System.Drawing.SizeF(7F, 14F);
+            this.AutoScaleDimensions = new System.Drawing.SizeF(7F, 15F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.ClientSize = new System.Drawing.Size(434, 561);
             this.Controls.Add(this.panelMain);
-            this.Font = new System.Drawing.Font("Roboto", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.Font = new System.Drawing.Font("Microsoft Sans Serif", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.Icon = ((System.Drawing.Icon)(resources.GetObject("$this.Icon")));
             this.MaximizeBox = false;
             this.Name = "FormDangNhap";
