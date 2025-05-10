@@ -58,6 +58,8 @@
             this.textBoxEmail.Size = new System.Drawing.Size(224, 19);
             this.textBoxEmail.TabIndex = 2;
             this.textBoxEmail.Text = "Email";
+            this.textBoxEmail.Enter += new System.EventHandler(this.textBoxEmail_Enter);
+            this.textBoxEmail.Leave += new System.EventHandler(this.textBoxEmail_Leave);
             // 
             // panelMain
             // 
@@ -150,6 +152,8 @@
             this.textBoxMatKhau.TabIndex = 2;
             this.textBoxMatKhau.Text = "Mật khẩu";
             this.textBoxMatKhau.UseSystemPasswordChar = true;
+            this.textBoxMatKhau.Enter += new System.EventHandler(this.textBoxMatKhau_Enter);
+            this.textBoxMatKhau.Leave += new System.EventHandler(this.textBoxMatKhau_Leave);
             // 
             // panelEmail
             // 

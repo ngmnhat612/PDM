@@ -72,11 +72,11 @@
             // labelNoiDung
             // 
             this.labelNoiDung.AutoSize = true;
-            this.labelNoiDung.Font = new System.Drawing.Font("Roboto Medium", 10F, System.Drawing.FontStyle.Bold);
+            this.labelNoiDung.Font = new System.Drawing.Font("Microsoft Sans Serif", 10F, System.Drawing.FontStyle.Bold);
             this.labelNoiDung.Location = new System.Drawing.Point(109, 206);
             this.labelNoiDung.Margin = new System.Windows.Forms.Padding(109, 3, 3, 3);
             this.labelNoiDung.Name = "labelNoiDung";
-            this.labelNoiDung.Size = new System.Drawing.Size(217, 51);
+            this.labelNoiDung.Size = new System.Drawing.Size(247, 51);
             this.labelNoiDung.TabIndex = 12;
             this.labelNoiDung.Text = "Nhập email của bạn để được gửi \r\nmã xác nhận thay đổi mật khẩu\r\n\r\n";
             this.labelNoiDung.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
@@ -84,11 +84,11 @@
             // labelNhapEmail
             // 
             this.labelNhapEmail.AutoSize = true;
-            this.labelNhapEmail.Font = new System.Drawing.Font("Roboto Black", 12F, System.Drawing.FontStyle.Bold);
+            this.labelNhapEmail.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Bold);
             this.labelNhapEmail.Location = new System.Drawing.Point(165, 184);
             this.labelNhapEmail.Margin = new System.Windows.Forms.Padding(165, 10, 165, 0);
             this.labelNhapEmail.Name = "labelNhapEmail";
-            this.labelNhapEmail.Size = new System.Drawing.Size(104, 19);
+            this.labelNhapEmail.Size = new System.Drawing.Size(116, 20);
             this.labelNhapEmail.TabIndex = 11;
             this.labelNhapEmail.Text = "NHẬP EMAIL";
             this.labelNhapEmail.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
@@ -99,7 +99,7 @@
             this.buttonQuayLai.Dock = System.Windows.Forms.DockStyle.Bottom;
             this.buttonQuayLai.FlatAppearance.BorderSize = 0;
             this.buttonQuayLai.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.buttonQuayLai.Font = new System.Drawing.Font("Roboto Light", 11.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.buttonQuayLai.Font = new System.Drawing.Font("Microsoft Sans Serif", 11.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.buttonQuayLai.Location = new System.Drawing.Point(0, 531);
             this.buttonQuayLai.Margin = new System.Windows.Forms.Padding(0);
             this.buttonQuayLai.Name = "buttonQuayLai";
@@ -107,11 +107,12 @@
             this.buttonQuayLai.TabIndex = 8;
             this.buttonQuayLai.Text = "Quay lại";
             this.buttonQuayLai.UseVisualStyleBackColor = false;
+            this.buttonQuayLai.Click += new System.EventHandler(this.buttonQuayLai_Click);
             // 
             // buttonGuiMa
             // 
             this.buttonGuiMa.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(112)))), ((int)(((byte)(141)))), ((int)(((byte)(160)))));
-            this.buttonGuiMa.Font = new System.Drawing.Font("Roboto Black", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.buttonGuiMa.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.buttonGuiMa.ForeColor = System.Drawing.Color.White;
             this.buttonGuiMa.Location = new System.Drawing.Point(92, 398);
             this.buttonGuiMa.Name = "buttonGuiMa";
@@ -119,6 +120,7 @@
             this.buttonGuiMa.TabIndex = 7;
             this.buttonGuiMa.Text = "GỬI MÃ QUA EMAIL";
             this.buttonGuiMa.UseVisualStyleBackColor = false;
+            this.buttonGuiMa.Click += new System.EventHandler(this.buttonGuiMa_Click);
             // 
             // panelEmail
             // 
@@ -134,14 +136,16 @@
             // 
             this.textBoxEmail.BackColor = System.Drawing.Color.Gainsboro;
             this.textBoxEmail.BorderStyle = System.Windows.Forms.BorderStyle.None;
-            this.textBoxEmail.Font = new System.Drawing.Font("Roboto", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.textBoxEmail.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.textBoxEmail.ForeColor = System.Drawing.Color.Gray;
             this.textBoxEmail.Location = new System.Drawing.Point(11, 15);
             this.textBoxEmail.Margin = new System.Windows.Forms.Padding(15);
             this.textBoxEmail.Name = "textBoxEmail";
-            this.textBoxEmail.Size = new System.Drawing.Size(224, 20);
+            this.textBoxEmail.Size = new System.Drawing.Size(224, 19);
             this.textBoxEmail.TabIndex = 2;
             this.textBoxEmail.Text = "Email";
+            this.textBoxEmail.Enter += new System.EventHandler(this.textBoxEmail_Enter);
+            this.textBoxEmail.Leave += new System.EventHandler(this.textBoxEmail_Leave);
             // 
             // pictureBoxKhongTheDangNhap
             // 
@@ -156,11 +160,11 @@
             // 
             // FormKhongTheDangNhap1
             // 
-            this.AutoScaleDimensions = new System.Drawing.SizeF(7F, 14F);
+            this.AutoScaleDimensions = new System.Drawing.SizeF(7F, 15F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.ClientSize = new System.Drawing.Size(434, 561);
             this.Controls.Add(this.panelMain);
-            this.Font = new System.Drawing.Font("Roboto", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.Font = new System.Drawing.Font("Microsoft Sans Serif", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.Icon = ((System.Drawing.Icon)(resources.GetObject("$this.Icon")));
             this.Margin = new System.Windows.Forms.Padding(4, 3, 4, 3);
             this.MaximizeBox = false;

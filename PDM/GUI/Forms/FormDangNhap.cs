@@ -73,5 +73,43 @@ namespace PDM
             FormKhongTheDangNhap1 formKhongTheDangNhap = new FormKhongTheDangNhap1();
             formKhongTheDangNhap.ShowDialog();
         }
+
+        private void textBoxEmail_Enter(object sender, EventArgs e)
+        {
+            if (textBoxEmail.Text == "Email")
+            {
+                textBoxEmail.Text = "";
+                textBoxEmail.ForeColor = Color.Black;
+            }
+        }
+
+        private void textBoxEmail_Leave(object sender, EventArgs e)
+        {
+            if (string.IsNullOrEmpty(textBoxEmail.Text))
+            {
+                textBoxEmail.Text = "Email";
+                textBoxEmail.ForeColor = Color.Gray;
+            }
+        }
+
+        private void textBoxMatKhau_Enter(object sender, EventArgs e)
+        {
+            if (textBoxMatKhau.Text == "Mật khẩu")
+            {
+                textBoxMatKhau.Text = "";
+                textBoxMatKhau.ForeColor = Color.Black;
+                textBoxMatKhau.UseSystemPasswordChar = true;
+            }
+        }
+
+        private void textBoxMatKhau_Leave(object sender, EventArgs e)
+        {
+            if (string.IsNullOrEmpty(textBoxMatKhau.Text))
+            {
+                textBoxMatKhau.Text = "Mật khẩu";
+                textBoxMatKhau.ForeColor = Color.Gray;
+                textBoxMatKhau.UseSystemPasswordChar = false;
+            }
+        }
     }
 }
