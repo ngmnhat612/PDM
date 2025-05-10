@@ -7,6 +7,7 @@ using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 using System.Windows.Forms;
+using PDM.BLL;
 
 namespace PDM
 {
@@ -16,5 +17,32 @@ namespace PDM
         {
             InitializeComponent();
         }
+
+        // CONTROLLOAD
+        private void ThietLapQuyTrinhPheDuyetControl_Load(object sender, EventArgs e)
+        {
+            ColumnLuongPheDuyet.Items.AddRange("Đang hoạt động", "Ngừng hoạt động");
+            LoadRecordTypesToDataGridView();
+        }
+
+        // Phương thức
+        private void LoadRecordTypesToDataGridView()
+        {
+            dataGridViewLoaiHoSo.Rows.Clear();
+            var recordTypes = RecordTypeBLL.GetAllRecordTypes();
+
+            foreach (var rt in recordTypes)
+            {
+                dataGridViewLoaiHoSo.Rows.Add(
+                    rt.RecordTypeCode,
+                    rt.RecordTypeName,
+                    rt.ApprovalWorkflowName,
+                    rt.RecordTypeStatus,
+                    rt.RecordTypeDescription
+                );
+            }
+        }
+
+
     }
 }
