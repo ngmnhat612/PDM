@@ -28,6 +28,17 @@ namespace PDM
         private void MainForm_Load(object sender, EventArgs e)
         {
             NotificationBLL.CheckAndSendExpiryWarnings();
+
+            comboBoxTrangThai.Items.AddRange(new string[]
+            {
+                "Chưa khởi động",
+                "Đang thực hiện",
+                "Tạm dừng",
+                "Hoàn thành",
+                "Đã hủy"
+            });
+            comboBoxTrangThai.SelectedIndex = -1;
+
         }
         private void MainForm_FormClosing(object sender, FormClosingEventArgs e)
         {
@@ -55,18 +66,21 @@ namespace PDM
         private void picturePDM_Click(object sender, EventArgs e)
         {
             panelMain.Controls.Clear();
+            panelMain.Controls.Add(labelVer);
         }
         private void pictureNguoiDung_Click(object sender, EventArgs e)
         {
             flowLayoutPanelNguoiDung.Visible = !flowLayoutPanelNguoiDung.Visible;
             panelThongBao.Visible = false;
             panelBoLoc.Visible = false;
+            panelEmail.Visible = false;
         }
         private void pictureThongBao_Click(object sender, EventArgs e)
         {
             panelThongBao.Visible = !panelThongBao.Visible;
             flowLayoutPanelNguoiDung.Visible = false;
             panelBoLoc.Visible = false;
+            panelEmail.Visible = false;
 
             if (!daLoadThongBao)
             {
@@ -76,13 +90,21 @@ namespace PDM
         }
         private void pictureEmail_Click(object sender, EventArgs e)
         {
-
+            panelEmail.Visible = !panelEmail.Visible;
+            flowLayoutPanelNguoiDung.Visible = false;
+            panelBoLoc.Visible = false;
+            panelThongBao.Visible = false;
         }
         private void pictureBoLoc_Click(object sender, EventArgs e)
         {
             panelBoLoc.Visible = !panelBoLoc.Visible;
             panelThongBao.Visible = false;
             flowLayoutPanelNguoiDung.Visible = false;
+            panelEmail.Visible = false;
+        }
+        private void pictureTimKiem_Click(object sender, EventArgs e)
+        {
+            //danhMucDuAnControl1.SearchProjects(textBoxSearch.Text);
         }
 
         // BUTTONCLICK
