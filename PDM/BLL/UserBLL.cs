@@ -1,17 +1,33 @@
-﻿using PDM.DAL;
+﻿using System.Collections.Generic;
+using PDM.DAL;
 using PDM.DTO;
 
 namespace PDM.BLL
 {
     public class UserBLL
     {
+        private readonly UserDAL _userDAL;
+
+        public UserBLL()
+        {
+            _userDAL = new UserDAL();
+        }
+
+        /// <summary>
+        /// Lấy toàn bộ danh sách người dùng
+        /// </summary>
+        public List<UserDTO> GetAllUsers()
+        {
+            return UserDAL.GetAllUsers();
+        }
+
         /// <summary>
         /// Kiểm tra đăng nhập với email và mật khẩu gốc (chưa mã hóa)
         /// </summary>
         /// <param name="email">Email đăng nhập</param>
         /// <param name="matKhauGoc">Mật khẩu người dùng nhập</param>
         /// <returns>User nếu hợp lệ, null nếu sai</returns>
-        public static User GetUserByEmailAndPassword(string email, string matKhauGoc)
+        public static UserDTO GetUserByEmailAndPassword(string email, string matKhauGoc)
         {
             // Mã hóa mật khẩu đầu vào
             string matKhauBam = SecurityHelper.ComputeSHA256Hash(matKhauGoc);

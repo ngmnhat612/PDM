@@ -49,7 +49,7 @@ namespace PDM
                 CurrentUser.UserID = user.UserID;
                 CurrentUser.UserEmail = user.UserEmail;
                 CurrentUser.UserName = user.UserName;
-                CurrentUser.UserTypeID = user.UserTypeID;
+                //CurrentUser.UserTypeID = user.UserType;
                 CurrentUser.DepartmentID = user.DepartmentID;
                 CurrentUser.PositionID = user.PositionID;
 

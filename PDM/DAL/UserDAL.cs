@@ -1,4 +1,5 @@
 ﻿using System;
+using System.Collections.Generic;
 using System.Data;
 using System.Data.SqlClient;
 using PDM.DTO;
@@ -7,7 +8,7 @@ namespace PDM.DAL
 {
     public class UserDAL
     {
-        public static User GetUserByEmailAndPassword(string email, string hashedPassword)
+        public static UserDTO GetUserByEmailAndPassword(string email, string hashedPassword)
         {
             using (SqlConnection con = Database.GetConnection())
             using (SqlCommand cmd = new SqlCommand("sp_GetUserByEmailAndPassword", con))
@@ -21,17 +22,16 @@ namespace PDM.DAL
 
                 if (dr.Read())
                 {
-                    return new User
+                    return new UserDTO
                     {
-                        UserID = (int)dr["UserID"],
-                        UserTypeID = (int)dr["UserTypeID"],
-                        DepartmentID = dr["DepartmentID"] as int?,
-                        PositionID = dr["PositionID"] as int?,
-                        UserEmail = dr["UserEmail"].ToString(),
+                        UserID = Convert.ToInt32(dr["UserID"]),
                         UserName = dr["UserName"].ToString(),
+                        UserEmail = dr["UserEmail"].ToString(),
                         UserPassword = dr["UserPassword"].ToString(),
                         UserStatus = dr["UserStatus"].ToString(),
-                        ExpiryDate = dr["ExpiryDate"] as DateTime?
+                        DepartmentID = dr["DepartmentID"] != DBNull.Value ? Convert.ToInt32(dr["DepartmentID"]) : (int?)null,
+                        PositionID = dr["PositionID"] != DBNull.Value ? Convert.ToInt32(dr["PositionID"]) : (int?)null,
+                        ExpiryDate = dr["ExpiryDate"] != DBNull.Value ? Convert.ToDateTime(dr["ExpiryDate"]) : (DateTime?)null
                     };
                 }
             }
@@ -39,9 +39,6 @@ namespace PDM.DAL
             return null;
         }
 
-        /// <summary>
-        /// Lấy hồ sơ người dùng theo UserID
-        /// </summary>
         public static UserProfile GetUserProfile(int userID)
         {
             UserProfile profile = null;
@@ -69,6 +66,44 @@ namespace PDM.DAL
             }
 
             return profile;
+        }
+
+        public static List<UserDTO> GetAllUsers()
+        {
+            List<UserDTO> users = new List<UserDTO>();
+
+            using (SqlConnection conn = Database.GetConnection())
+            using (SqlCommand cmd = new SqlCommand("GetAllUsers", conn))
+            {
+                cmd.CommandType = CommandType.StoredProcedure;
+                conn.Open();
+
+                SqlDataReader reader = cmd.ExecuteReader();
+                while (reader.Read())
+                {
+                    UserDTO user = new UserDTO
+                    {
+                        UserID = Convert.ToInt32(reader["UserID"]),
+                        UserName = reader["UserName"].ToString(),
+                        UserEmail = reader["UserEmail"].ToString(),
+                        UserTypeName = reader["UserTypeName"].ToString(),
+                        UserTypeCode = reader["UserTypeCode"].ToString(),
+                        DepartmentID = reader["DepartmentID"] != DBNull.Value ? Convert.ToInt32(reader["DepartmentID"]) : (int?)null,
+                        DepartmentName = reader["DepartmentName"].ToString(),
+                        PositionID = reader["PositionID"] != DBNull.Value ? Convert.ToInt32(reader["PositionID"]) : (int?)null,
+                        PositionName = reader["PositionName"].ToString(),
+                        UserStatus = reader["UserStatus"].ToString(),
+                        ExpiryDate = reader["ExpiryDate"] != DBNull.Value ? Convert.ToDateTime(reader["ExpiryDate"]) : (DateTime?)null,
+
+                    };
+
+
+                    users.Add(user);
+                }
+                reader.Close();
+            }
+
+            return users;
         }
     }
 }
