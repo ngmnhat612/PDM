@@ -8,11 +8,16 @@ using System.Text;
 using System.Threading.Tasks;
 using System.Windows.Forms;
 using PDM.BLL;
+using PDM.DAL;
+using PDM.DTO;
 
 namespace PDM
 {
     public partial class DanhMucDuAnControl : UserControl
     {
+        // Khai báo biến thành viên
+        private List<Project> originalProjects = new List<Project>();
+
         public DanhMucDuAnControl()
         {
             InitializeComponent();
@@ -20,9 +25,10 @@ namespace PDM
         // CONTROLLOAD
         private void DanhMucDuAnControl_Load(object sender, EventArgs e)
         {
-            LoadProjectsToDataGridView();
+            LoadProjects();
         }
 
+        // Phương thức
         public void SelectTabPageByName(string tabName)
         {
             foreach (TabPage tab in tabControlDanhMucDuAn.TabPages)
@@ -35,11 +41,15 @@ namespace PDM
             }
         }
 
-        // Phương thức
-        private void LoadProjectsToDataGridView()
+        public void LoadProjects()
+        {
+            originalProjects = ProjectBLL.GetAllProjects();
+            DisplayProjects(originalProjects);
+        }
+
+        private void DisplayProjects(List<Project> projects)
         {
             dataGridViewDanhSachDuAn.Rows.Clear();
-            var projects = ProjectBLL.GetAllProjects();
 
             foreach (var p in projects)
             {
@@ -57,6 +67,32 @@ namespace PDM
             }
         }
 
-        
+        public void SearchProjects(string keyword)
+        {
+            if (string.IsNullOrWhiteSpace(keyword))
+            {
+                DisplayProjects(originalProjects);
+                return;
+            }
+
+            keyword = keyword.Trim().ToLower();
+            var filtered = originalProjects.FindAll(p =>
+                (p.ProjectCode != null && p.ProjectCode.ToLower().Contains(keyword)) ||
+                (p.ProjectName != null && p.ProjectName.ToLower().Contains(keyword)) ||
+                (p.ManagerName != null && p.ManagerName.ToLower().Contains(keyword))
+            );
+
+            DisplayProjects(filtered);
+        }
+        public void FilterProjects(string status, DateTime? startDate = null)
+        {
+            var filtered = originalProjects.FindAll(p =>
+                (string.IsNullOrEmpty(status) || p.ProjectStatus == status) &&
+                (!startDate.HasValue || (p.ProjectStartDate.HasValue && p.ProjectStartDate.Value.Date == startDate.Value.Date))
+            );
+
+            DisplayProjects(filtered);
+        }
+
     }
 }

@@ -103,6 +103,7 @@
     <Compile Include="BLL\NotificationBLL.cs" />
     <Compile Include="BLL\ProjectBLL.cs" />
     <Compile Include="BLL\RecordBLL.cs" />
+    <Compile Include="BLL\RecordTypeBLL.cs" />
     <Compile Include="BLL\SecurityHelper.cs" />
     <Compile Include="BLL\UpdatePasswordBLL.cs" />
     <Compile Include="BLL\UserBLL.cs" />
@@ -114,6 +115,7 @@
     <Compile Include="DAL\RecordDAL.cs" />
     <Compile Include="DAL\UpdatePasswordDAL.cs" />
     <Compile Include="DAL\UserCheckDAL.cs" />
+    <Compile Include="DAL\RecordTypeDAL.cs" />
     <Compile Include="DAL\UserDAL.cs" />
     <Compile Include="DTO\Approval.cs" />
     <Compile Include="DTO\ApprovalStep.cs" />
@@ -158,12 +160,6 @@
     </Compile>
     <Compile Include="GUI\UserControls\DanhMucTaiLieuControl.Designer.cs">
       <DependentUpon>DanhMucTaiLieuControl.cs</DependentUpon>
-    </Compile>
-    <Compile Include="GUI\UserControls\EmailControl.cs">
-      <SubType>UserControl</SubType>
-    </Compile>
-    <Compile Include="GUI\UserControls\EmailControl.Designer.cs">
-      <DependentUpon>EmailControl.cs</DependentUpon>
     </Compile>
     <Compile Include="GUI\Forms\FormDangNhap.cs">
       <SubType>Form</SubType>
@@ -247,9 +243,6 @@
     </EmbeddedResource>
     <EmbeddedResource Include="GUI\UserControls\DanhMucTaiLieuControl.resx">
       <DependentUpon>DanhMucTaiLieuControl.cs</DependentUpon>
-    </EmbeddedResource>
-    <EmbeddedResource Include="GUI\UserControls\EmailControl.resx">
-      <DependentUpon>EmailControl.cs</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="GUI\Forms\FormDangNhap.resx">
       <DependentUpon>FormDangNhap.cs</DependentUpon>
