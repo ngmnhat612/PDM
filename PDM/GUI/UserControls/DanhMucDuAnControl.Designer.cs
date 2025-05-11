@@ -28,7 +28,7 @@
         /// </summary>
         private void InitializeComponent()
         {
-            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle1 = new System.Windows.Forms.DataGridViewCellStyle();
+            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle3 = new System.Windows.Forms.DataGridViewCellStyle();
             System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(DanhMucDuAnControl));
             this.tabControlDanhMucDuAn = new System.Windows.Forms.TabControl();
             this.tabPageNhapLieuDuAn = new System.Windows.Forms.TabPage();
@@ -69,7 +69,8 @@
             this.ColumnMoTa = new System.Windows.Forms.DataGridViewTextBoxColumn();
             this.ColumnGhiChu = new System.Windows.Forms.DataGridViewTextBoxColumn();
             this.toolStripDanhSachDuAn = new System.Windows.Forms.ToolStrip();
-            this.toolStripButton1 = new System.Windows.Forms.ToolStripButton();
+            this.toolStripButtonXemChiTiet = new System.Windows.Forms.ToolStripButton();
+            this.toolStripButtonLamMoi = new System.Windows.Forms.ToolStripButton();
             this.tabControlDanhMucDuAn.SuspendLayout();
             this.tabPageNhapLieuDuAn.SuspendLayout();
             this.groupBoxThongTinDuAn.SuspendLayout();
@@ -382,14 +383,14 @@
             this.ColumnNgayKetThuc,
             this.ColumnMoTa,
             this.ColumnGhiChu});
-            dataGridViewCellStyle1.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleLeft;
-            dataGridViewCellStyle1.BackColor = System.Drawing.SystemColors.Window;
-            dataGridViewCellStyle1.Font = new System.Drawing.Font("Roboto", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            dataGridViewCellStyle1.ForeColor = System.Drawing.SystemColors.ControlText;
-            dataGridViewCellStyle1.SelectionBackColor = System.Drawing.SystemColors.Highlight;
-            dataGridViewCellStyle1.SelectionForeColor = System.Drawing.SystemColors.HighlightText;
-            dataGridViewCellStyle1.WrapMode = System.Windows.Forms.DataGridViewTriState.True;
-            this.dataGridViewDanhSachDuAn.DefaultCellStyle = dataGridViewCellStyle1;
+            dataGridViewCellStyle3.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleLeft;
+            dataGridViewCellStyle3.BackColor = System.Drawing.SystemColors.Window;
+            dataGridViewCellStyle3.Font = new System.Drawing.Font("Roboto", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            dataGridViewCellStyle3.ForeColor = System.Drawing.SystemColors.ControlText;
+            dataGridViewCellStyle3.SelectionBackColor = System.Drawing.SystemColors.Highlight;
+            dataGridViewCellStyle3.SelectionForeColor = System.Drawing.SystemColors.HighlightText;
+            dataGridViewCellStyle3.WrapMode = System.Windows.Forms.DataGridViewTriState.True;
+            this.dataGridViewDanhSachDuAn.DefaultCellStyle = dataGridViewCellStyle3;
             this.dataGridViewDanhSachDuAn.Dock = System.Windows.Forms.DockStyle.Fill;
             this.dataGridViewDanhSachDuAn.Location = new System.Drawing.Point(2, 29);
             this.dataGridViewDanhSachDuAn.Margin = new System.Windows.Forms.Padding(0);
@@ -496,22 +497,33 @@
             // 
             // toolStripDanhSachDuAn
             // 
+            this.toolStripDanhSachDuAn.Font = new System.Drawing.Font("Roboto", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.toolStripDanhSachDuAn.ImageScalingSize = new System.Drawing.Size(20, 20);
             this.toolStripDanhSachDuAn.Items.AddRange(new System.Windows.Forms.ToolStripItem[] {
-            this.toolStripButton1});
+            this.toolStripButtonXemChiTiet,
+            this.toolStripButtonLamMoi});
             this.toolStripDanhSachDuAn.Location = new System.Drawing.Point(2, 2);
             this.toolStripDanhSachDuAn.Name = "toolStripDanhSachDuAn";
             this.toolStripDanhSachDuAn.Size = new System.Drawing.Size(747, 27);
             this.toolStripDanhSachDuAn.TabIndex = 1;
             this.toolStripDanhSachDuAn.Text = "toolStrip1";
             // 
-            // toolStripButton1
+            // toolStripButtonXemChiTiet
             // 
-            this.toolStripButton1.Image = ((System.Drawing.Image)(resources.GetObject("toolStripButton1.Image")));
-            this.toolStripButton1.ImageTransparentColor = System.Drawing.Color.Magenta;
-            this.toolStripButton1.Name = "toolStripButton1";
-            this.toolStripButton1.Size = new System.Drawing.Size(94, 24);
-            this.toolStripButton1.Text = "Xem chi tiết";
+            this.toolStripButtonXemChiTiet.Image = ((System.Drawing.Image)(resources.GetObject("toolStripButtonXemChiTiet.Image")));
+            this.toolStripButtonXemChiTiet.ImageTransparentColor = System.Drawing.Color.Magenta;
+            this.toolStripButtonXemChiTiet.Name = "toolStripButtonXemChiTiet";
+            this.toolStripButtonXemChiTiet.Size = new System.Drawing.Size(95, 24);
+            this.toolStripButtonXemChiTiet.Text = "Xem chi tiết";
+            // 
+            // toolStripButtonLamMoi
+            // 
+            this.toolStripButtonLamMoi.Image = ((System.Drawing.Image)(resources.GetObject("toolStripButtonLamMoi.Image")));
+            this.toolStripButtonLamMoi.ImageTransparentColor = System.Drawing.Color.Magenta;
+            this.toolStripButtonLamMoi.Name = "toolStripButtonLamMoi";
+            this.toolStripButtonLamMoi.Size = new System.Drawing.Size(79, 24);
+            this.toolStripButtonLamMoi.Text = "Làm mới";
+            this.toolStripButtonLamMoi.Click += new System.EventHandler(this.toolStripButtonLamMoi_Click);
             // 
             // DanhMucDuAnControl
             // 
@@ -576,6 +588,7 @@
         private System.Windows.Forms.DataGridViewTextBoxColumn ColumnNgayKetThuc;
         private System.Windows.Forms.DataGridViewTextBoxColumn ColumnMoTa;
         private System.Windows.Forms.DataGridViewTextBoxColumn ColumnGhiChu;
-        private System.Windows.Forms.ToolStripButton toolStripButton1;
+        private System.Windows.Forms.ToolStripButton toolStripButtonXemChiTiet;
+        private System.Windows.Forms.ToolStripButton toolStripButtonLamMoi;
     }
 }

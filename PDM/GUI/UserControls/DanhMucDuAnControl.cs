@@ -28,6 +28,12 @@ namespace PDM
             LoadProjects();
         }
 
+        // TOOLSTRIPBUTTONCLICK
+        private void toolStripButtonLamMoi_Click(object sender, EventArgs e)
+        {
+            LoadProjects();
+        }
+
         // Phương thức
         public void SelectTabPageByName(string tabName)
         {
@@ -67,32 +73,25 @@ namespace PDM
             }
         }
 
-        public void SearchProjects(string keyword)
+        public void SearchAndFilterProjects(string keyword, string status, DateTime? createdDate, DateTime? startDate, DateTime? endDate)
         {
-            if (string.IsNullOrWhiteSpace(keyword))
-            {
-                DisplayProjects(originalProjects);
-                return;
-            }
+            keyword = keyword?.Trim().ToLower();
 
-            keyword = keyword.Trim().ToLower();
-            var filtered = originalProjects.FindAll(p =>
-                (p.ProjectCode != null && p.ProjectCode.ToLower().Contains(keyword)) ||
-                (p.ProjectName != null && p.ProjectName.ToLower().Contains(keyword)) ||
-                (p.ManagerName != null && p.ManagerName.ToLower().Contains(keyword))
-            );
+            var filtered = originalProjects.Where(p =>
 
-            DisplayProjects(filtered);
-        }
-        public void FilterProjects(string status, DateTime? startDate = null)
-        {
-            var filtered = originalProjects.FindAll(p =>
+                (string.IsNullOrEmpty(keyword) ||
+                    (p.ProjectCode != null && p.ProjectCode.ToLower().Contains(keyword)) ||
+                    (p.ProjectName != null && p.ProjectName.ToLower().Contains(keyword)) ||
+                    (p.ManagerName != null && p.ManagerName.ToLower().Contains(keyword))) &&
+
                 (string.IsNullOrEmpty(status) || p.ProjectStatus == status) &&
-                (!startDate.HasValue || (p.ProjectStartDate.HasValue && p.ProjectStartDate.Value.Date == startDate.Value.Date))
-            );
+
+                (!createdDate.HasValue || p.ProjectCreationDate.Date == createdDate.Value) &&
+                (!startDate.HasValue || (p.ProjectStartDate.HasValue && p.ProjectStartDate.Value.Date == startDate.Value)) &&
+                (!endDate.HasValue || (p.ProjectEndDate.HasValue && p.ProjectEndDate.Value.Date == endDate.Value))
+            ).ToList();
 
             DisplayProjects(filtered);
         }
-
     }
 }

@@ -8,9 +8,9 @@ namespace PDM.DAL
 {
     public class DocumentDAL
     {
-        public static List<DocumentDataGridViewDTO> GetAllDocuments()
+        public static List<Document> GetAllDocuments()
         {
-            List<DocumentDataGridViewDTO> list = new List<DocumentDataGridViewDTO>();
+            List<Document> list = new List<Document>();
 
             using (SqlConnection con = Database.GetConnection())
             using (SqlCommand cmd = new SqlCommand("sp_GetAllDocuments", con))
@@ -21,7 +21,7 @@ namespace PDM.DAL
                 SqlDataReader dr = cmd.ExecuteReader();
                 while (dr.Read())
                 {
-                    DocumentDataGridViewDTO d = new DocumentDataGridViewDTO
+                    Document d = new Document
                     {
                         DocumentCode = dr["DocumentCode"]?.ToString(),
                         DocumentName = dr["DocumentName"]?.ToString(),

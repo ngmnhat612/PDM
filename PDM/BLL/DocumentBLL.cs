@@ -6,7 +6,7 @@ namespace PDM.BLL
 {
     public class DocumentBLL
     {
-        public static List<DocumentDataGridViewDTO> GetAllDocuments()
+        public static List<Document> GetAllDocuments()
         {
             return DocumentDAL.GetAllDocuments();
         }

@@ -2,7 +2,7 @@ using System;
 
 namespace PDM.DTO
 {
-    public class DocumentDataGridViewDTO
+    public class Document
     {
         public string DocumentCode { get; set; }
         public string DocumentName { get; set; }

@@ -128,6 +128,24 @@
     <Compile Include="DTO\UserNotification.cs" />
     <Compile Include="DTO\UserProfile.cs" />
     <Compile Include="DTO\UserType.cs" />
+    <Compile Include="GUI\UserControls\BoLocDuAnControl.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="GUI\UserControls\BoLocDuAnControl.Designer.cs">
+      <DependentUpon>BoLocDuAnControl.cs</DependentUpon>
+    </Compile>
+    <Compile Include="GUI\UserControls\BoLocHoSoControl.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="GUI\UserControls\BoLocHoSoControl.Designer.cs">
+      <DependentUpon>BoLocHoSoControl.cs</DependentUpon>
+    </Compile>
+    <Compile Include="GUI\UserControls\BoLocTaiLieuControl.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="GUI\UserControls\BoLocTaiLieuControl.Designer.cs">
+      <DependentUpon>BoLocTaiLieuControl.cs</DependentUpon>
+    </Compile>
     <Compile Include="GUI\UserControls\DanhMucDuAnControl.cs">
       <SubType>UserControl</SubType>
     </Compile>
@@ -216,6 +234,15 @@
     </Compile>
     <Compile Include="Session\CurrentUser.cs" />
     <Compile Include="Session\SessionManager.cs" />
+    <EmbeddedResource Include="GUI\UserControls\BoLocDuAnControl.resx">
+      <DependentUpon>BoLocDuAnControl.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="GUI\UserControls\BoLocHoSoControl.resx">
+      <DependentUpon>BoLocHoSoControl.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="GUI\UserControls\BoLocTaiLieuControl.resx">
+      <DependentUpon>BoLocTaiLieuControl.cs</DependentUpon>
+    </EmbeddedResource>
     <EmbeddedResource Include="GUI\UserControls\DanhMucDuAnControl.resx">
       <DependentUpon>DanhMucDuAnControl.cs</DependentUpon>
     </EmbeddedResource>
