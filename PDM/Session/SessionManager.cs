@@ -10,9 +10,9 @@ namespace PDM.Session
     {
         public static int SessionID { get; private set; }
 
-        public static void TaoSession(int userId)
+        public static void CreateSession(int userId)
         {
-            string ipAddress = LayDiaChiIP();
+            string ipAddress = GetIPAddress();
 
             using (SqlConnection con = Database.GetConnection())
             using (SqlCommand cmd = new SqlCommand("sp_CreateUserSession", con))
@@ -26,7 +26,7 @@ namespace PDM.Session
             }
         }
 
-        public static void KetThucSession()
+        public static void EndSession()
         {
             using (SqlConnection con = Database.GetConnection())
             using (SqlCommand cmd = new SqlCommand("sp_CloseUserSession", con))
@@ -39,7 +39,7 @@ namespace PDM.Session
             }
         }
 
-        private static string LayDiaChiIP()
+        private static string GetIPAddress()
         {
             string hostName = Dns.GetHostName();
             var ipEntry = Dns.GetHostEntry(hostName);

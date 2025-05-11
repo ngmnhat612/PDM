@@ -8,6 +8,7 @@ using System.Text;
 using System.Threading.Tasks;
 using System.Windows.Forms;
 using PDM.BLL;
+using PDM.GUI.UserControls;
 using PDM.Session;
 
 namespace PDM
@@ -17,6 +18,17 @@ namespace PDM
         // Khai báo biến thành viên
         private bool daLoadThongBao = false;
         private bool daDangXuat = false;
+
+        private DanhMucDuAnControl danhMucDuAn;
+        private DanhMucHoSoControl danhMucHoSo;
+        private DanhMucTaiLieuControl danhMucTaiLieu;
+        private BoLocDuAnControl boLocDuAn;
+        private BoLocHoSoControl boLocHoSo;
+        private BoLocTaiLieuControl boLocTaiLieu;
+        private PheDuyetControl pheDuyet;
+        private ThietLapQuyTrinhPheDuyetControl thietLapQuyTrinhPheDuyet;
+        private ThietLapMaControl thietLapMa;
+        private QuanLyNguoiDungControl quanLyNguoiDung;
 
         public MainForm()
         {
@@ -28,16 +40,6 @@ namespace PDM
         private void MainForm_Load(object sender, EventArgs e)
         {
             NotificationBLL.CheckAndSendExpiryWarnings();
-
-            comboBoxTrangThai.Items.AddRange(new string[]
-            {
-                "Chưa khởi động",
-                "Đang thực hiện",
-                "Tạm dừng",
-                "Hoàn thành",
-                "Đã hủy"
-            });
-            comboBoxTrangThai.SelectedIndex = -1;
 
         }
         private void MainForm_FormClosing(object sender, FormClosingEventArgs e)
@@ -58,14 +60,14 @@ namespace PDM
                 }
             }
 
-            // Kết thúc session nếu chưa logout
-            SessionManager.KetThucSession();
+            SessionManager.EndSession();
         }
 
         // PICTURECLICK
         private void picturePDM_Click(object sender, EventArgs e)
         {
-            panelMain.Controls.Clear();
+            foreach (Control ctrl in panelMain.Controls.OfType<UserControl>().ToList())
+                panelMain.Controls.Remove(ctrl);
             panelMain.Controls.Add(labelVer);
         }
         private void pictureNguoiDung_Click(object sender, EventArgs e)
@@ -95,6 +97,78 @@ namespace PDM
             panelBoLoc.Visible = false;
             panelThongBao.Visible = false;
         }
+        private void buttonMoi_Click(object sender, EventArgs e)
+        {
+            flowLayoutPanelMoi.Visible = !flowLayoutPanelMoi.Visible;
+        }
+
+        // Chức năng Tìm kiếm và Lọc
+        private void pictureTimKiem_Click(object sender, EventArgs e)
+        {
+            panelBoLoc.Visible = false;
+
+            string keyword = textBoxSearch.Text.Trim();
+
+            if (panelMain.Controls.Contains(danhMucDuAn))
+            {
+                if (boLocDuAn != null)
+                {
+                    string status = boLocDuAn.SelectedStatus;
+                    DateTime? createdDate = boLocDuAn.CreatedDate;
+                    DateTime? startDate = boLocDuAn.StartDate;
+                    DateTime? endDate = boLocDuAn.EndDate;
+
+                    danhMucDuAn.SearchAndFilterProjects(keyword, status, createdDate, startDate, endDate);
+                }
+                else
+                {
+                    MessageBox.Show("Không tìm thấy bộ lọc dự án.", "Thông báo", MessageBoxButtons.OK, MessageBoxIcon.Warning);
+                }
+            }
+            else if (panelMain.Controls.Contains(danhMucHoSo))
+            {
+                if (boLocHoSo != null)
+                {
+                    string recordType = boLocHoSo.SelectedRecordType;
+                    string status = boLocHoSo.SelectedStatus;
+                    DateTime? createdDate = boLocHoSo.CreatedDate;
+                    DateTime? releaseDate = boLocHoSo.ReleaseDate;
+                    DateTime? expiryDate = boLocHoSo.ExpiryDate;
+
+                    danhMucHoSo.SearchAndFilterRecords(keyword, recordType, status, createdDate, releaseDate, expiryDate);
+                }
+                else
+                {
+                    MessageBox.Show("Không tìm thấy bộ lọc hồ sơ.", "Thông báo", MessageBoxButtons.OK, MessageBoxIcon.Warning);
+                }
+            }
+            else if (panelMain.Controls.Contains(danhMucTaiLieu))
+            {
+                if (boLocTaiLieu != null)
+                {
+                    string status = boLocTaiLieu.SelectedStatus;
+                    string format = boLocTaiLieu.SelectedFormat;
+                    DateTime? uploadDate = boLocTaiLieu.CreatedDate;
+                    DateTime? releaseDate = boLocTaiLieu.ReleaseDate;
+                    DateTime? expiryDate = boLocTaiLieu.ExpiryDate;
+
+                    danhMucTaiLieu.SearchAndFilterDocuments(keyword, status, format, uploadDate, releaseDate, expiryDate);
+                }
+                else
+                {
+                    MessageBox.Show("Không tìm thấy bộ lọc tài liệu.", "Thông báo", MessageBoxButtons.OK, MessageBoxIcon.Warning);
+                }
+            }
+            else
+            {
+                MessageBox.Show(
+                    "Bạn cần mở mục 'Danh mục' trước khi tìm kiếm.",
+                    "Thông báo",
+                    MessageBoxButtons.OK,
+                    MessageBoxIcon.Information
+                );
+            }
+        }
         private void pictureBoLoc_Click(object sender, EventArgs e)
         {
             panelBoLoc.Visible = !panelBoLoc.Visible;
@@ -102,54 +176,70 @@ namespace PDM
             flowLayoutPanelNguoiDung.Visible = false;
             panelEmail.Visible = false;
         }
-        private void pictureTimKiem_Click(object sender, EventArgs e)
-        {
-            //danhMucDuAnControl1.SearchProjects(textBoxSearch.Text);
-        }
-
-        // BUTTONCLICK
-        private void buttonMoi_Click(object sender, EventArgs e)
-        {
-            flowLayoutPanelMoi.Visible = !flowLayoutPanelMoi.Visible;
-        }
-
         private void buttonDanhMucDuAn_Click(object sender, EventArgs e)
         {
-            // Xóa các control cũ trong panelMain
-            panelMain.Controls.Clear();
-            // Tạo một instance của UserControl
-            DanhMucDuAnControl danhMucDuAn = new DanhMucDuAnControl();
-            // Thêm UserControl vào panelMain
+            RemoveCurrentUserControlFromPanel();
+
+            if (danhMucDuAn == null)
+                danhMucDuAn = new DanhMucDuAnControl();
             panelMain.Controls.Add(danhMucDuAn);
-            // Gọi method SelectTabPageByName và truyền tên tabPage cần chọn
             danhMucDuAn.SelectTabPageByName("tabPageDanhSachDuAn");
+
+            panelBoLoc.BringToFront();
+            panelThongBao.BringToFront();
+            panelEmail.BringToFront();
+            flowLayoutPanelNguoiDung.BringToFront();
+
+            panelBoLoc1.Controls.Clear();
+            if (boLocDuAn == null)
+                boLocDuAn = new BoLocDuAnControl();
+            panelBoLoc1.Controls.Add(boLocDuAn);
         }
+
         private void buttonDanhMucHoSo_Click(object sender, EventArgs e)
         {
-            // Xóa các control cũ trong panelMain
-            panelMain.Controls.Clear();
-            // Tạo một instance của UserControl
-            DanhMucHoSoControl danhMucHoSo = new DanhMucHoSoControl();
-            // Thêm UserControl vào panelMain
+            RemoveCurrentUserControlFromPanel();
+
+            if (danhMucHoSo == null)
+                danhMucHoSo = new DanhMucHoSoControl();
             panelMain.Controls.Add(danhMucHoSo);
-            // Gọi method SelectTabPageByName và truyền tên tabPage cần chọn
             danhMucHoSo.SelectTabPageByName("tabPageDanhSachHoSo");
+
+            panelBoLoc.BringToFront();
+            panelThongBao.BringToFront();
+            panelEmail.BringToFront();
+            flowLayoutPanelNguoiDung.BringToFront();
+
+            panelBoLoc1.Controls.Clear();
+            if (boLocHoSo == null)
+                boLocHoSo = new BoLocHoSoControl();
+            panelBoLoc1.Controls.Add(boLocHoSo);
         }
         private void buttonDanhMucTaiLieu_Click(object sender, EventArgs e)
         {
-            // Xóa các control cũ trong panelMain
-            panelMain.Controls.Clear();
-            // Tạo một instance của UserControl
-            DanhMucTaiLieuControl danhMucTaiLieu = new DanhMucTaiLieuControl();
-            // Thêm UserControl vào panelMain
+            RemoveCurrentUserControlFromPanel();
+
+            if (danhMucTaiLieu == null)
+                danhMucTaiLieu = new DanhMucTaiLieuControl();
             panelMain.Controls.Add(danhMucTaiLieu);
-            // Gọi method SelectTabPageByName và truyền tên tabPage cần chọn
             danhMucTaiLieu.SelectTabPageByName("tabPageDanhSachTaiLieu");
+
+            panelBoLoc.BringToFront();
+            panelThongBao.BringToFront();
+            panelEmail.BringToFront();
+            flowLayoutPanelNguoiDung.BringToFront();
+
+            panelBoLoc1.Controls.Clear();
+            if (boLocTaiLieu == null)
+                boLocTaiLieu = new BoLocTaiLieuControl();
+            panelBoLoc1.Controls.Add(boLocTaiLieu);
         }
+
+        //
         private void buttonPheDuyet_Click(object sender, EventArgs e)
         {
-            // Xóa các control cũ trong panelMain
-            panelMain.Controls.Clear();
+            RemoveCurrentUserControlFromPanel();
+
             // Tạo một instance của UserControl
             PheDuyetControl pheDuyet = new PheDuyetControl();
             // Thêm UserControl vào panelMain
@@ -157,8 +247,8 @@ namespace PDM
         }
         private void buttonTLQTPD_Click(object sender, EventArgs e)
         {
-            // Xóa các control cũ trong panelMain
-            panelMain.Controls.Clear();
+            RemoveCurrentUserControlFromPanel();
+
             // Tạo một instance của UserControl
             ThietLapQuyTrinhPheDuyetControl thietLapQuyTrinhPheDuyet = new ThietLapQuyTrinhPheDuyetControl();
             // Thêm UserControl vào panelMain
@@ -166,8 +256,8 @@ namespace PDM
         }
         private void buttonThietLapMa_Click(object sender, EventArgs e)
         {
-            // Xóa các control cũ trong panelMain
-            panelMain.Controls.Clear();
+            RemoveCurrentUserControlFromPanel();
+
             // Tạo một instance của UserControl
             ThietLapMaControl thietLapMa = new ThietLapMaControl();
             // Thêm UserControl vào panelMain
@@ -175,8 +265,8 @@ namespace PDM
         }
         private void buttonQuanLyNguoiDung_Click(object sender, EventArgs e)
         {
-            // Xóa các control cũ trong panelMain
-            panelMain.Controls.Clear();
+            RemoveCurrentUserControlFromPanel();
+
             // Tạo một instance của UserControl
             QuanLyNguoiDungControl quanLyNguoiDung = new QuanLyNguoiDungControl();
             // Thêm UserControl vào panelMain
@@ -192,7 +282,7 @@ namespace PDM
             daDangXuat = true;
 
             // Kết thúc session
-            SessionManager.KetThucSession();
+            SessionManager.EndSession();
             CurrentUser.Clear();
 
             this.Hide();
@@ -273,10 +363,36 @@ namespace PDM
             }
         }
 
+        // DATETIMEPICKERVALUECHANGED
+        private void dateTimePickerNgayTao_ValueChanged(object sender, EventArgs e)
+        {
+            //if (dateTimePickerNgayTao.Checked)
+            //{
+            //    dateTimePickerNgayBatDau.Checked = false;
+            //    dateTimePickerNgayKetThuc.Checked = false;
+            //}
+        }
+        private void dateTimePickerNgayBatDau_ValueChanged(object sender, EventArgs e)
+        {
+            //if (dateTimePickerNgayBatDau.Checked)
+            //{
+            //    dateTimePickerNgayTao.Checked = false;
+            //    dateTimePickerNgayKetThuc.Checked = false;
+            //}
+        }
+        private void dateTimePickerNgayKetThuc_ValueChanged(object sender, EventArgs e)
+        {
+            //if (dateTimePickerNgayKetThuc.Checked)
+            //{
+            //    dateTimePickerNgayBatDau.Checked = false;
+            //    dateTimePickerNgayTao.Checked = false;
+            //}
+        }
+
         // Phương thức
         private void LoadNotificationsToDataGridView()
         {
-            int userID = CurrentUser.UserID; // Giả định đã có thông tin người dùng hiện tại
+            int userID = CurrentUser.UserID;
 
             // Lấy danh sách tất cả và danh sách chưa đọc
             var danhSachTatCa = NotificationBLL.GetNotificationsByUserID(userID);
@@ -322,6 +438,13 @@ namespace PDM
             return time.ToString("dd/MM/yyyy");
         }
 
+        private void RemoveCurrentUserControlFromPanel()
+        {
+            var uc = panelMain.Controls.OfType<UserControl>().FirstOrDefault();
+            if (uc != null)
+                panelMain.Controls.Remove(uc);
+            panelMain.Controls.Remove(labelVer);
+        }
 
     }
 }

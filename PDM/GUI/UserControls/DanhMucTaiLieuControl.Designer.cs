@@ -28,7 +28,8 @@
         /// </summary>
         private void InitializeComponent()
         {
-            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle3 = new System.Windows.Forms.DataGridViewCellStyle();
+            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle2 = new System.Windows.Forms.DataGridViewCellStyle();
+            System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(DanhMucTaiLieuControl));
             this.tabControlDanhMucTaiLieu = new System.Windows.Forms.TabControl();
             this.tabPageNhapLieuTaiLieu = new System.Windows.Forms.TabPage();
             this.groupBoxThongTinTaiLieu = new System.Windows.Forms.GroupBox();
@@ -90,6 +91,8 @@
             this.ColumnGhiChu = new System.Windows.Forms.DataGridViewTextBoxColumn();
             this.toolStripDanhSachTaiLieu = new System.Windows.Forms.ToolStrip();
             this.openFileDialog = new System.Windows.Forms.OpenFileDialog();
+            this.toolStripButtonXemChiTiet = new System.Windows.Forms.ToolStripButton();
+            this.toolStripButtonLamMoi = new System.Windows.Forms.ToolStripButton();
             this.tabControlDanhMucTaiLieu.SuspendLayout();
             this.tabPageNhapLieuTaiLieu.SuspendLayout();
             this.groupBoxThongTinTaiLieu.SuspendLayout();
@@ -100,6 +103,7 @@
             this.flowLayoutPanelDinhKem.SuspendLayout();
             this.tabPageDanhSachTaiLieu.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.dataGridViewDanhSachTaiLieu)).BeginInit();
+            this.toolStripDanhSachTaiLieu.SuspendLayout();
             this.SuspendLayout();
             // 
             // tabControlDanhMucTaiLieu
@@ -118,11 +122,11 @@
             // tabPageNhapLieuTaiLieu
             // 
             this.tabPageNhapLieuTaiLieu.Controls.Add(this.groupBoxThongTinTaiLieu);
-            this.tabPageNhapLieuTaiLieu.Location = new System.Drawing.Point(4, 27);
+            this.tabPageNhapLieuTaiLieu.Location = new System.Drawing.Point(4, 23);
             this.tabPageNhapLieuTaiLieu.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
             this.tabPageNhapLieuTaiLieu.Name = "tabPageNhapLieuTaiLieu";
             this.tabPageNhapLieuTaiLieu.Padding = new System.Windows.Forms.Padding(3, 2, 3, 2);
-            this.tabPageNhapLieuTaiLieu.Size = new System.Drawing.Size(1004, 592);
+            this.tabPageNhapLieuTaiLieu.Size = new System.Drawing.Size(1004, 596);
             this.tabPageNhapLieuTaiLieu.TabIndex = 0;
             this.tabPageNhapLieuTaiLieu.Text = "Nhập liệu tài liệu";
             this.tabPageNhapLieuTaiLieu.UseVisualStyleBackColor = true;
@@ -135,7 +139,7 @@
             this.groupBoxThongTinTaiLieu.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
             this.groupBoxThongTinTaiLieu.Name = "groupBoxThongTinTaiLieu";
             this.groupBoxThongTinTaiLieu.Padding = new System.Windows.Forms.Padding(3, 2, 3, 2);
-            this.groupBoxThongTinTaiLieu.Size = new System.Drawing.Size(998, 588);
+            this.groupBoxThongTinTaiLieu.Size = new System.Drawing.Size(998, 592);
             this.groupBoxThongTinTaiLieu.TabIndex = 2;
             this.groupBoxThongTinTaiLieu.TabStop = false;
             this.groupBoxThongTinTaiLieu.Text = "Thông tin tài liệu";
@@ -147,10 +151,10 @@
             this.flowLayoutPanelBanVe.Controls.Add(this.panelThongTinTaiLieu3);
             this.flowLayoutPanelBanVe.Dock = System.Windows.Forms.DockStyle.Fill;
             this.flowLayoutPanelBanVe.FlowDirection = System.Windows.Forms.FlowDirection.TopDown;
-            this.flowLayoutPanelBanVe.Location = new System.Drawing.Point(3, 21);
+            this.flowLayoutPanelBanVe.Location = new System.Drawing.Point(3, 17);
             this.flowLayoutPanelBanVe.Margin = new System.Windows.Forms.Padding(0);
             this.flowLayoutPanelBanVe.Name = "flowLayoutPanelBanVe";
-            this.flowLayoutPanelBanVe.Size = new System.Drawing.Size(992, 565);
+            this.flowLayoutPanelBanVe.Size = new System.Drawing.Size(992, 573);
             this.flowLayoutPanelBanVe.TabIndex = 0;
             // 
             // panelThongTinTaiLieu1
@@ -175,7 +179,7 @@
             this.textBoxTenTaiLieu.Location = new System.Drawing.Point(228, 102);
             this.textBoxTenTaiLieu.Margin = new System.Windows.Forms.Padding(4, 4, 40, 4);
             this.textBoxTenTaiLieu.Name = "textBoxTenTaiLieu";
-            this.textBoxTenTaiLieu.Size = new System.Drawing.Size(719, 26);
+            this.textBoxTenTaiLieu.Size = new System.Drawing.Size(719, 22);
             this.textBoxTenTaiLieu.TabIndex = 18;
             // 
             // textBoxMaTaiLieu
@@ -183,7 +187,7 @@
             this.textBoxMaTaiLieu.Location = new System.Drawing.Point(228, 68);
             this.textBoxMaTaiLieu.Margin = new System.Windows.Forms.Padding(4, 4, 40, 4);
             this.textBoxMaTaiLieu.Name = "textBoxMaTaiLieu";
-            this.textBoxMaTaiLieu.Size = new System.Drawing.Size(719, 26);
+            this.textBoxMaTaiLieu.Size = new System.Drawing.Size(719, 22);
             this.textBoxMaTaiLieu.TabIndex = 17;
             // 
             // textBoxThuocVeHoSo
@@ -191,7 +195,7 @@
             this.textBoxThuocVeHoSo.Location = new System.Drawing.Point(228, 33);
             this.textBoxThuocVeHoSo.Margin = new System.Windows.Forms.Padding(4, 4, 40, 4);
             this.textBoxThuocVeHoSo.Name = "textBoxThuocVeHoSo";
-            this.textBoxThuocVeHoSo.Size = new System.Drawing.Size(719, 26);
+            this.textBoxThuocVeHoSo.Size = new System.Drawing.Size(719, 22);
             this.textBoxThuocVeHoSo.TabIndex = 16;
             // 
             // checkBoxBanVe
@@ -201,7 +205,7 @@
             this.checkBoxBanVe.Location = new System.Drawing.Point(569, 139);
             this.checkBoxBanVe.Margin = new System.Windows.Forms.Padding(4);
             this.checkBoxBanVe.Name = "checkBoxBanVe";
-            this.checkBoxBanVe.Size = new System.Drawing.Size(78, 22);
+            this.checkBoxBanVe.Size = new System.Drawing.Size(65, 18);
             this.checkBoxBanVe.TabIndex = 6;
             this.checkBoxBanVe.Text = "Bản vẽ:";
             this.checkBoxBanVe.UseVisualStyleBackColor = true;
@@ -213,7 +217,7 @@
             this.labelLoaiTaiLieu.Location = new System.Drawing.Point(33, 140);
             this.labelLoaiTaiLieu.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
             this.labelLoaiTaiLieu.Name = "labelLoaiTaiLieu";
-            this.labelLoaiTaiLieu.Size = new System.Drawing.Size(90, 18);
+            this.labelLoaiTaiLieu.Size = new System.Drawing.Size(72, 14);
             this.labelLoaiTaiLieu.TabIndex = 5;
             this.labelLoaiTaiLieu.Text = "Loại tài liệu:";
             // 
@@ -223,7 +227,7 @@
             this.labelTenTaiLieu.Location = new System.Drawing.Point(33, 106);
             this.labelTenTaiLieu.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
             this.labelTenTaiLieu.Name = "labelTenTaiLieu";
-            this.labelTenTaiLieu.Size = new System.Drawing.Size(85, 18);
+            this.labelTenTaiLieu.Size = new System.Drawing.Size(68, 14);
             this.labelTenTaiLieu.TabIndex = 4;
             this.labelTenTaiLieu.Text = "Tên tài liệu:";
             // 
@@ -233,7 +237,7 @@
             this.labelMaTaiLieu.Location = new System.Drawing.Point(33, 71);
             this.labelMaTaiLieu.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
             this.labelMaTaiLieu.Name = "labelMaTaiLieu";
-            this.labelMaTaiLieu.Size = new System.Drawing.Size(82, 18);
+            this.labelMaTaiLieu.Size = new System.Drawing.Size(66, 14);
             this.labelMaTaiLieu.TabIndex = 3;
             this.labelMaTaiLieu.Text = "Mã tài liệu:";
             // 
@@ -243,7 +247,7 @@
             this.labelThuocVeHoSo.Location = new System.Drawing.Point(33, 37);
             this.labelThuocVeHoSo.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
             this.labelThuocVeHoSo.Name = "labelThuocVeHoSo";
-            this.labelThuocVeHoSo.Size = new System.Drawing.Size(115, 18);
+            this.labelThuocVeHoSo.Size = new System.Drawing.Size(92, 14);
             this.labelThuocVeHoSo.TabIndex = 1;
             this.labelThuocVeHoSo.Text = "Thuộc về hồ sơ:";
             // 
@@ -253,7 +257,7 @@
             this.comboBoxLoaiTaiLieu.Location = new System.Drawing.Point(228, 137);
             this.comboBoxLoaiTaiLieu.Margin = new System.Windows.Forms.Padding(4);
             this.comboBoxLoaiTaiLieu.Name = "comboBoxLoaiTaiLieu";
-            this.comboBoxLoaiTaiLieu.Size = new System.Drawing.Size(332, 26);
+            this.comboBoxLoaiTaiLieu.Size = new System.Drawing.Size(332, 22);
             this.comboBoxLoaiTaiLieu.TabIndex = 2;
             // 
             // panelThongTinTaiLieu2
@@ -274,7 +278,7 @@
             this.textBoxSoThuTuTrang.Location = new System.Drawing.Point(695, 0);
             this.textBoxSoThuTuTrang.Margin = new System.Windows.Forms.Padding(0);
             this.textBoxSoThuTuTrang.Name = "textBoxSoThuTuTrang";
-            this.textBoxSoThuTuTrang.Size = new System.Drawing.Size(252, 26);
+            this.textBoxSoThuTuTrang.Size = new System.Drawing.Size(252, 22);
             this.textBoxSoThuTuTrang.TabIndex = 20;
             // 
             // textBoxTongSoTrang
@@ -282,7 +286,7 @@
             this.textBoxTongSoTrang.Location = new System.Drawing.Point(228, 0);
             this.textBoxTongSoTrang.Margin = new System.Windows.Forms.Padding(0);
             this.textBoxTongSoTrang.Name = "textBoxTongSoTrang";
-            this.textBoxTongSoTrang.Size = new System.Drawing.Size(332, 26);
+            this.textBoxTongSoTrang.Size = new System.Drawing.Size(332, 22);
             this.textBoxTongSoTrang.TabIndex = 19;
             // 
             // labelSoThuTuTrang
@@ -291,7 +295,7 @@
             this.labelSoThuTuTrang.Location = new System.Drawing.Point(569, 4);
             this.labelSoThuTuTrang.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
             this.labelSoThuTuTrang.Name = "labelSoThuTuTrang";
-            this.labelSoThuTuTrang.Size = new System.Drawing.Size(112, 18);
+            this.labelSoThuTuTrang.Size = new System.Drawing.Size(91, 14);
             this.labelSoThuTuTrang.TabIndex = 11;
             this.labelSoThuTuTrang.Text = "Số thứ tự trang:";
             // 
@@ -301,7 +305,7 @@
             this.labelTongSoTrang.Location = new System.Drawing.Point(33, 4);
             this.labelTongSoTrang.Margin = new System.Windows.Forms.Padding(4);
             this.labelTongSoTrang.Name = "labelTongSoTrang";
-            this.labelTongSoTrang.Size = new System.Drawing.Size(104, 18);
+            this.labelTongSoTrang.Size = new System.Drawing.Size(85, 14);
             this.labelTongSoTrang.TabIndex = 10;
             this.labelTongSoTrang.Text = "Tổng số trang:";
             // 
@@ -401,7 +405,7 @@
             this.comboBoxMucDichPhatHanh.Location = new System.Drawing.Point(228, 47);
             this.comboBoxMucDichPhatHanh.Margin = new System.Windows.Forms.Padding(4, 12, 4, 4);
             this.comboBoxMucDichPhatHanh.Name = "comboBoxMucDichPhatHanh";
-            this.comboBoxMucDichPhatHanh.Size = new System.Drawing.Size(332, 26);
+            this.comboBoxMucDichPhatHanh.Size = new System.Drawing.Size(332, 22);
             this.comboBoxMucDichPhatHanh.TabIndex = 29;
             // 
             // buttonHuy
@@ -448,7 +452,7 @@
             this.textBoxSoSuaDoi.Location = new System.Drawing.Point(764, 116);
             this.textBoxSoSuaDoi.Margin = new System.Windows.Forms.Padding(4);
             this.textBoxSoSuaDoi.Name = "textBoxSoSuaDoi";
-            this.textBoxSoSuaDoi.Size = new System.Drawing.Size(183, 26);
+            this.textBoxSoSuaDoi.Size = new System.Drawing.Size(183, 22);
             this.textBoxSoSuaDoi.TabIndex = 24;
             // 
             // comboBoxNguonGocTaiLieu
@@ -457,7 +461,7 @@
             this.comboBoxNguonGocTaiLieu.Location = new System.Drawing.Point(228, 116);
             this.comboBoxNguonGocTaiLieu.Margin = new System.Windows.Forms.Padding(4);
             this.comboBoxNguonGocTaiLieu.Name = "comboBoxNguonGocTaiLieu";
-            this.comboBoxNguonGocTaiLieu.Size = new System.Drawing.Size(332, 26);
+            this.comboBoxNguonGocTaiLieu.Size = new System.Drawing.Size(332, 22);
             this.comboBoxNguonGocTaiLieu.TabIndex = 23;
             // 
             // textBoxNgayHetHanTaiLieu
@@ -465,7 +469,7 @@
             this.textBoxNgayHetHanTaiLieu.Location = new System.Drawing.Point(764, 81);
             this.textBoxNgayHetHanTaiLieu.Margin = new System.Windows.Forms.Padding(4);
             this.textBoxNgayHetHanTaiLieu.Name = "textBoxNgayHetHanTaiLieu";
-            this.textBoxNgayHetHanTaiLieu.Size = new System.Drawing.Size(183, 26);
+            this.textBoxNgayHetHanTaiLieu.Size = new System.Drawing.Size(183, 22);
             this.textBoxNgayHetHanTaiLieu.TabIndex = 22;
             // 
             // comboBoxTrangThaiTaiLieu
@@ -474,7 +478,7 @@
             this.comboBoxTrangThaiTaiLieu.Location = new System.Drawing.Point(228, 12);
             this.comboBoxTrangThaiTaiLieu.Margin = new System.Windows.Forms.Padding(4, 12, 4, 4);
             this.comboBoxTrangThaiTaiLieu.Name = "comboBoxTrangThaiTaiLieu";
-            this.comboBoxTrangThaiTaiLieu.Size = new System.Drawing.Size(332, 26);
+            this.comboBoxTrangThaiTaiLieu.Size = new System.Drawing.Size(332, 22);
             this.comboBoxTrangThaiTaiLieu.TabIndex = 19;
             // 
             // textBoxSoPhienBanHieuChinh
@@ -482,7 +486,7 @@
             this.textBoxSoPhienBanHieuChinh.Location = new System.Drawing.Point(764, 47);
             this.textBoxSoPhienBanHieuChinh.Margin = new System.Windows.Forms.Padding(4);
             this.textBoxSoPhienBanHieuChinh.Name = "textBoxSoPhienBanHieuChinh";
-            this.textBoxSoPhienBanHieuChinh.Size = new System.Drawing.Size(183, 26);
+            this.textBoxSoPhienBanHieuChinh.Size = new System.Drawing.Size(183, 22);
             this.textBoxSoPhienBanHieuChinh.TabIndex = 21;
             // 
             // labelGhiChu
@@ -491,7 +495,7 @@
             this.labelGhiChu.Location = new System.Drawing.Point(33, 214);
             this.labelGhiChu.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
             this.labelGhiChu.Name = "labelGhiChu";
-            this.labelGhiChu.Size = new System.Drawing.Size(62, 18);
+            this.labelGhiChu.Size = new System.Drawing.Size(51, 14);
             this.labelGhiChu.TabIndex = 14;
             this.labelGhiChu.Text = "Ghi chú:";
             // 
@@ -501,7 +505,7 @@
             this.labelMoTaTaiLieu.Location = new System.Drawing.Point(33, 154);
             this.labelMoTaTaiLieu.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
             this.labelMoTaTaiLieu.Name = "labelMoTaTaiLieu";
-            this.labelMoTaTaiLieu.Size = new System.Drawing.Size(100, 18);
+            this.labelMoTaTaiLieu.Size = new System.Drawing.Size(80, 14);
             this.labelMoTaTaiLieu.TabIndex = 15;
             this.labelMoTaTaiLieu.Text = "Mô tả tài liệu:";
             // 
@@ -511,7 +515,7 @@
             this.labelTrangThaiTaiLieu.Location = new System.Drawing.Point(33, 16);
             this.labelTrangThaiTaiLieu.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
             this.labelTrangThaiTaiLieu.Name = "labelTrangThaiTaiLieu";
-            this.labelTrangThaiTaiLieu.Size = new System.Drawing.Size(127, 18);
+            this.labelTrangThaiTaiLieu.Size = new System.Drawing.Size(105, 14);
             this.labelTrangThaiTaiLieu.TabIndex = 9;
             this.labelTrangThaiTaiLieu.Text = "Trạng thái tài liệu:";
             // 
@@ -521,7 +525,7 @@
             this.labelSoSuaDoi.Location = new System.Drawing.Point(569, 119);
             this.labelSoSuaDoi.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
             this.labelSoSuaDoi.Name = "labelSoSuaDoi";
-            this.labelSoSuaDoi.Size = new System.Drawing.Size(85, 18);
+            this.labelSoSuaDoi.Size = new System.Drawing.Size(67, 14);
             this.labelSoSuaDoi.TabIndex = 13;
             this.labelSoSuaDoi.Text = "Số sửa đổi:";
             // 
@@ -531,7 +535,7 @@
             this.labelNgayPhatHanhTaiLieu.Location = new System.Drawing.Point(33, 85);
             this.labelNgayPhatHanhTaiLieu.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
             this.labelNgayPhatHanhTaiLieu.Name = "labelNgayPhatHanhTaiLieu";
-            this.labelNgayPhatHanhTaiLieu.Size = new System.Drawing.Size(164, 18);
+            this.labelNgayPhatHanhTaiLieu.Size = new System.Drawing.Size(137, 14);
             this.labelNgayPhatHanhTaiLieu.TabIndex = 10;
             this.labelNgayPhatHanhTaiLieu.Text = "Ngày phát hành tài liệu:";
             // 
@@ -541,7 +545,7 @@
             this.labelMucDichPhatHanh.Location = new System.Drawing.Point(33, 50);
             this.labelMucDichPhatHanh.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
             this.labelMucDichPhatHanh.Name = "labelMucDichPhatHanh";
-            this.labelMucDichPhatHanh.Size = new System.Drawing.Size(143, 18);
+            this.labelMucDichPhatHanh.Size = new System.Drawing.Size(118, 14);
             this.labelMucDichPhatHanh.TabIndex = 12;
             this.labelMucDichPhatHanh.Text = "Mục đích phát hành:";
             // 
@@ -551,7 +555,7 @@
             this.labelSoPhienBanHieuChinh.Location = new System.Drawing.Point(569, 50);
             this.labelSoPhienBanHieuChinh.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
             this.labelSoPhienBanHieuChinh.Name = "labelSoPhienBanHieuChinh";
-            this.labelSoPhienBanHieuChinh.Size = new System.Drawing.Size(170, 18);
+            this.labelSoPhienBanHieuChinh.Size = new System.Drawing.Size(140, 14);
             this.labelSoPhienBanHieuChinh.TabIndex = 7;
             this.labelSoPhienBanHieuChinh.Text = "Số phiên bản hiệu chỉnh:";
             // 
@@ -561,7 +565,7 @@
             this.labelNgayHetHanTaiLieu.Location = new System.Drawing.Point(569, 85);
             this.labelNgayHetHanTaiLieu.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
             this.labelNgayHetHanTaiLieu.Name = "labelNgayHetHanTaiLieu";
-            this.labelNgayHetHanTaiLieu.Size = new System.Drawing.Size(148, 18);
+            this.labelNgayHetHanTaiLieu.Size = new System.Drawing.Size(122, 14);
             this.labelNgayHetHanTaiLieu.TabIndex = 9;
             this.labelNgayHetHanTaiLieu.Text = "Ngày hết hạn tài liệu:";
             // 
@@ -570,7 +574,7 @@
             this.textBoxNgayPhatHanhTaiLieu.Location = new System.Drawing.Point(228, 81);
             this.textBoxNgayPhatHanhTaiLieu.Margin = new System.Windows.Forms.Padding(4);
             this.textBoxNgayPhatHanhTaiLieu.Name = "textBoxNgayPhatHanhTaiLieu";
-            this.textBoxNgayPhatHanhTaiLieu.Size = new System.Drawing.Size(332, 26);
+            this.textBoxNgayPhatHanhTaiLieu.Size = new System.Drawing.Size(332, 22);
             this.textBoxNgayPhatHanhTaiLieu.TabIndex = 0;
             // 
             // labelNguonGocTaiLieu
@@ -579,7 +583,7 @@
             this.labelNguonGocTaiLieu.Location = new System.Drawing.Point(33, 119);
             this.labelNguonGocTaiLieu.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
             this.labelNguonGocTaiLieu.Name = "labelNguonGocTaiLieu";
-            this.labelNguonGocTaiLieu.Size = new System.Drawing.Size(134, 18);
+            this.labelNguonGocTaiLieu.Size = new System.Drawing.Size(109, 14);
             this.labelNguonGocTaiLieu.TabIndex = 8;
             this.labelNguonGocTaiLieu.Text = "Nguồn gốc tài liệu:";
             // 
@@ -587,11 +591,11 @@
             // 
             this.tabPageDanhSachTaiLieu.Controls.Add(this.dataGridViewDanhSachTaiLieu);
             this.tabPageDanhSachTaiLieu.Controls.Add(this.toolStripDanhSachTaiLieu);
-            this.tabPageDanhSachTaiLieu.Location = new System.Drawing.Point(4, 27);
+            this.tabPageDanhSachTaiLieu.Location = new System.Drawing.Point(4, 23);
             this.tabPageDanhSachTaiLieu.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
             this.tabPageDanhSachTaiLieu.Name = "tabPageDanhSachTaiLieu";
             this.tabPageDanhSachTaiLieu.Padding = new System.Windows.Forms.Padding(3, 2, 3, 2);
-            this.tabPageDanhSachTaiLieu.Size = new System.Drawing.Size(1004, 592);
+            this.tabPageDanhSachTaiLieu.Size = new System.Drawing.Size(1004, 596);
             this.tabPageDanhSachTaiLieu.TabIndex = 1;
             this.tabPageDanhSachTaiLieu.Text = "Danh sách tài liệu";
             this.tabPageDanhSachTaiLieu.UseVisualStyleBackColor = true;
@@ -618,22 +622,22 @@
             this.ColumnDinhDang,
             this.ColumnMoTa,
             this.ColumnGhiChu});
-            dataGridViewCellStyle3.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleLeft;
-            dataGridViewCellStyle3.BackColor = System.Drawing.SystemColors.Window;
-            dataGridViewCellStyle3.Font = new System.Drawing.Font("Roboto", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            dataGridViewCellStyle3.ForeColor = System.Drawing.SystemColors.ControlText;
-            dataGridViewCellStyle3.SelectionBackColor = System.Drawing.SystemColors.Highlight;
-            dataGridViewCellStyle3.SelectionForeColor = System.Drawing.SystemColors.HighlightText;
-            dataGridViewCellStyle3.WrapMode = System.Windows.Forms.DataGridViewTriState.True;
-            this.dataGridViewDanhSachTaiLieu.DefaultCellStyle = dataGridViewCellStyle3;
+            dataGridViewCellStyle2.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleLeft;
+            dataGridViewCellStyle2.BackColor = System.Drawing.SystemColors.Window;
+            dataGridViewCellStyle2.Font = new System.Drawing.Font("Roboto", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            dataGridViewCellStyle2.ForeColor = System.Drawing.SystemColors.ControlText;
+            dataGridViewCellStyle2.SelectionBackColor = System.Drawing.SystemColors.Highlight;
+            dataGridViewCellStyle2.SelectionForeColor = System.Drawing.SystemColors.HighlightText;
+            dataGridViewCellStyle2.WrapMode = System.Windows.Forms.DataGridViewTriState.True;
+            this.dataGridViewDanhSachTaiLieu.DefaultCellStyle = dataGridViewCellStyle2;
             this.dataGridViewDanhSachTaiLieu.Dock = System.Windows.Forms.DockStyle.Fill;
-            this.dataGridViewDanhSachTaiLieu.Location = new System.Drawing.Point(3, 27);
+            this.dataGridViewDanhSachTaiLieu.Location = new System.Drawing.Point(3, 29);
             this.dataGridViewDanhSachTaiLieu.Margin = new System.Windows.Forms.Padding(0);
             this.dataGridViewDanhSachTaiLieu.Name = "dataGridViewDanhSachTaiLieu";
             this.dataGridViewDanhSachTaiLieu.ReadOnly = true;
             this.dataGridViewDanhSachTaiLieu.RowHeadersWidth = 30;
             this.dataGridViewDanhSachTaiLieu.RowHeadersWidthSizeMode = System.Windows.Forms.DataGridViewRowHeadersWidthSizeMode.DisableResizing;
-            this.dataGridViewDanhSachTaiLieu.Size = new System.Drawing.Size(998, 563);
+            this.dataGridViewDanhSachTaiLieu.Size = new System.Drawing.Size(998, 565);
             this.dataGridViewDanhSachTaiLieu.TabIndex = 4;
             // 
             // ColumnMaTaiLieu
@@ -779,10 +783,14 @@
             // 
             // toolStripDanhSachTaiLieu
             // 
+            this.toolStripDanhSachTaiLieu.Font = new System.Drawing.Font("Roboto", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.toolStripDanhSachTaiLieu.ImageScalingSize = new System.Drawing.Size(20, 20);
+            this.toolStripDanhSachTaiLieu.Items.AddRange(new System.Windows.Forms.ToolStripItem[] {
+            this.toolStripButtonXemChiTiet,
+            this.toolStripButtonLamMoi});
             this.toolStripDanhSachTaiLieu.Location = new System.Drawing.Point(3, 2);
             this.toolStripDanhSachTaiLieu.Name = "toolStripDanhSachTaiLieu";
-            this.toolStripDanhSachTaiLieu.Size = new System.Drawing.Size(998, 25);
+            this.toolStripDanhSachTaiLieu.Size = new System.Drawing.Size(998, 27);
             this.toolStripDanhSachTaiLieu.TabIndex = 1;
             this.toolStripDanhSachTaiLieu.Text = "toolStrip1";
             // 
@@ -790,6 +798,23 @@
             // 
             this.openFileDialog.FileName = "openFileDialog1";
             this.openFileDialog.FileOk += new System.ComponentModel.CancelEventHandler(this.openFileDialog_FileOk);
+            // 
+            // toolStripButtonXemChiTiet
+            // 
+            this.toolStripButtonXemChiTiet.Image = ((System.Drawing.Image)(resources.GetObject("toolStripButtonXemChiTiet.Image")));
+            this.toolStripButtonXemChiTiet.ImageTransparentColor = System.Drawing.Color.Magenta;
+            this.toolStripButtonXemChiTiet.Name = "toolStripButtonXemChiTiet";
+            this.toolStripButtonXemChiTiet.Size = new System.Drawing.Size(95, 24);
+            this.toolStripButtonXemChiTiet.Text = "Xem chi tiết";
+            // 
+            // toolStripButtonLamMoi
+            // 
+            this.toolStripButtonLamMoi.Image = ((System.Drawing.Image)(resources.GetObject("toolStripButtonLamMoi.Image")));
+            this.toolStripButtonLamMoi.ImageTransparentColor = System.Drawing.Color.Magenta;
+            this.toolStripButtonLamMoi.Name = "toolStripButtonLamMoi";
+            this.toolStripButtonLamMoi.Size = new System.Drawing.Size(79, 24);
+            this.toolStripButtonLamMoi.Text = "Làm mới";
+            this.toolStripButtonLamMoi.Click += new System.EventHandler(this.toolStripButtonLamMoi_Click);
             // 
             // DanhMucTaiLieuControl
             // 
@@ -814,6 +839,8 @@
             this.tabPageDanhSachTaiLieu.ResumeLayout(false);
             this.tabPageDanhSachTaiLieu.PerformLayout();
             ((System.ComponentModel.ISupportInitialize)(this.dataGridViewDanhSachTaiLieu)).EndInit();
+            this.toolStripDanhSachTaiLieu.ResumeLayout(false);
+            this.toolStripDanhSachTaiLieu.PerformLayout();
             this.ResumeLayout(false);
 
         }
@@ -881,5 +908,7 @@
         private System.Windows.Forms.DataGridViewTextBoxColumn ColumnMoTa;
         private System.Windows.Forms.DataGridViewTextBoxColumn ColumnGhiChu;
         private System.Windows.Forms.Label labelDaDinhKem;
+        private System.Windows.Forms.ToolStripButton toolStripButtonXemChiTiet;
+        private System.Windows.Forms.ToolStripButton toolStripButtonLamMoi;
     }
 }

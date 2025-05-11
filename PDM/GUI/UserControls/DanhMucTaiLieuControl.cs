@@ -9,14 +9,18 @@ using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 using System.Windows.Forms;
+using System.Xml.Linq;
 using PDM.BLL;
 using PDM.DAL;
+using PDM.DTO;
 
 namespace PDM
 {
     public partial class DanhMucTaiLieuControl : UserControl
     {
         // Khai báo biến thành viên
+        private List<Document> originalDocuments = new List<Document>();
+
         private string uploadedFilePath = "";
         private string uploadedFileName = "";
         private string uploadedFileExtension = "";
@@ -30,26 +34,21 @@ namespace PDM
         // CONTROLLOAD
         private void DanhMucTaiLieuControl_Load(object sender, EventArgs e)
         {
-            LoadDocumentsToDataGridView();
+            LoadDocuments();
         }
 
-        public void SelectTabPageByName(string tabName)
-        {
-            foreach (TabPage tab in tabControlDanhMucTaiLieu.TabPages)
-            {
-                if (tab.Name == tabName)
-                {
-                    tabControlDanhMucTaiLieu.SelectedTab = tab;
-                    break;
-                }
-            }
-        }
-
+        //
         private void checkBoxBanVe_CheckedChanged(object sender, EventArgs e)
         {
             panelThongTinTaiLieu2.Visible = !panelThongTinTaiLieu2.Visible;
         }
-        
+
+        //
+        private void toolStripButtonLamMoi_Click(object sender, EventArgs e)
+        {
+            LoadDocuments();
+        }
+
         // BUTTONCLICK
         private void buttonDinhKem_Click(object sender, EventArgs e)
         {
@@ -136,12 +135,29 @@ namespace PDM
         }
 
         // Phương thức
-        private void LoadDocumentsToDataGridView()
+        public void SelectTabPageByName(string tabName)
+        {
+            foreach (TabPage tab in tabControlDanhMucTaiLieu.TabPages)
+            {
+                if (tab.Name == tabName)
+                {
+                    tabControlDanhMucTaiLieu.SelectedTab = tab;
+                    break;
+                }
+            }
+        }
+
+        public void LoadDocuments()
+        {
+            originalDocuments = DocumentBLL.GetAllDocuments();
+            DisplayDocuments(originalDocuments);
+        }
+
+        private void DisplayDocuments(List<Document> docs)
         {
             dataGridViewDanhSachTaiLieu.Rows.Clear();
-            var documents = DocumentBLL.GetAllDocuments();
 
-            foreach (var d in documents)
+            foreach (var d in docs)
             {
                 dataGridViewDanhSachTaiLieu.Rows.Add(
                     d.DocumentCode,
@@ -159,5 +175,37 @@ namespace PDM
                 );
             }
         }
+
+        public void SearchAndFilterDocuments(
+            string keyword,
+            string status,
+            string format,
+            DateTime? uploadDate,
+            DateTime? releaseDate,
+            DateTime? expiryDate)
+        {
+            keyword = keyword?.Trim().ToLower();
+
+            var filtered = originalDocuments.Where(d =>
+
+                (string.IsNullOrEmpty(keyword) ||
+                    (!string.IsNullOrEmpty(d.DocumentCode) && d.DocumentCode.ToLower().StartsWith(keyword)) ||
+                    (!string.IsNullOrEmpty(d.DocumentName) && d.DocumentName.ToLower().StartsWith(keyword)) ||
+                    (!string.IsNullOrEmpty(d.RecordNames) && d.RecordNames.ToLower().Contains(keyword))     ||
+                    (!string.IsNullOrEmpty(d.UploaderName) && d.UploaderName.ToLower() == keyword)
+                ) &&
+
+                (string.IsNullOrEmpty(status) || d.DocumentStatus == status) &&
+                (string.IsNullOrEmpty(format) || d.DocumentFileExtension == format) &&
+
+                (!uploadDate.HasValue || d.DocumentUploadDate.Date == uploadDate.Value.Date) &&
+                (!releaseDate.HasValue || (d.DocumentReleaseDate.HasValue && d.DocumentReleaseDate.Value.Date == releaseDate.Value.Date)) &&
+                (!expiryDate.HasValue || (d.DocumentExpiryDate.HasValue && d.DocumentExpiryDate.Value.Date == expiryDate.Value.Date))
+            ).ToList();
+
+            DisplayDocuments(filtered);
+        }
+
+
     }
 }

@@ -54,7 +54,7 @@ namespace PDM
                 CurrentUser.PositionID = user.PositionID;
 
                 // Tạo session
-                SessionManager.TaoSession(user.UserID);
+                SessionManager.CreateSession(user.UserID);
 
                 // Mở MainForm
                 this.DialogResult = DialogResult.OK;

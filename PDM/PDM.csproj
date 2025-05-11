@@ -86,6 +86,7 @@
     <Compile Include="BLL\NotificationBLL.cs" />
     <Compile Include="BLL\ProjectBLL.cs" />
     <Compile Include="BLL\RecordBLL.cs" />
+    <Compile Include="BLL\RecordTypeBLL.cs" />
     <Compile Include="BLL\SecurityHelper.cs" />
     <Compile Include="BLL\UserBLL.cs" />
     <Compile Include="DAL\Database.cs" />
@@ -93,6 +94,7 @@
     <Compile Include="DAL\NotificationDAL.cs" />
     <Compile Include="DAL\ProjectDAL.cs" />
     <Compile Include="DAL\RecordDAL.cs" />
+    <Compile Include="DAL\RecordTypeDAL.cs" />
     <Compile Include="DAL\UserDAL.cs" />
     <Compile Include="DTO\Approval.cs" />
     <Compile Include="DTO\ApprovalStep.cs" />
@@ -126,6 +128,24 @@
     <Compile Include="DTO\UserNotification.cs" />
     <Compile Include="DTO\UserProfile.cs" />
     <Compile Include="DTO\UserType.cs" />
+    <Compile Include="GUI\UserControls\BoLocDuAnControl.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="GUI\UserControls\BoLocDuAnControl.Designer.cs">
+      <DependentUpon>BoLocDuAnControl.cs</DependentUpon>
+    </Compile>
+    <Compile Include="GUI\UserControls\BoLocHoSoControl.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="GUI\UserControls\BoLocHoSoControl.Designer.cs">
+      <DependentUpon>BoLocHoSoControl.cs</DependentUpon>
+    </Compile>
+    <Compile Include="GUI\UserControls\BoLocTaiLieuControl.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="GUI\UserControls\BoLocTaiLieuControl.Designer.cs">
+      <DependentUpon>BoLocTaiLieuControl.cs</DependentUpon>
+    </Compile>
     <Compile Include="GUI\UserControls\DanhMucDuAnControl.cs">
       <SubType>UserControl</SubType>
     </Compile>
@@ -214,6 +234,15 @@
     </Compile>
     <Compile Include="Session\CurrentUser.cs" />
     <Compile Include="Session\SessionManager.cs" />
+    <EmbeddedResource Include="GUI\UserControls\BoLocDuAnControl.resx">
+      <DependentUpon>BoLocDuAnControl.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="GUI\UserControls\BoLocHoSoControl.resx">
+      <DependentUpon>BoLocHoSoControl.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="GUI\UserControls\BoLocTaiLieuControl.resx">
+      <DependentUpon>BoLocTaiLieuControl.cs</DependentUpon>
+    </EmbeddedResource>
     <EmbeddedResource Include="GUI\UserControls\DanhMucDuAnControl.resx">
       <DependentUpon>DanhMucDuAnControl.cs</DependentUpon>
     </EmbeddedResource>
