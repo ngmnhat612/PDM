@@ -30,7 +30,7 @@ namespace PDM
         /// </summary>
         private void InitializeComponent()
         {
-            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle2 = new System.Windows.Forms.DataGridViewCellStyle();
+            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle3 = new System.Windows.Forms.DataGridViewCellStyle();
             System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(DanhMucHoSoControl));
             this.tabControlDanhMucHoSo = new System.Windows.Forms.TabControl();
             this.tabPageNhapLieuHoSo = new System.Windows.Forms.TabPage();
@@ -86,9 +86,9 @@ namespace PDM
             this.tabControlDanhMucHoSo.Controls.Add(this.tabPageNhapLieuHoSo);
             this.tabControlDanhMucHoSo.Controls.Add(this.tabPageDanhSachHoSo);
             this.tabControlDanhMucHoSo.Dock = System.Windows.Forms.DockStyle.Fill;
-            this.tabControlDanhMucHoSo.Font = new System.Drawing.Font("Roboto", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.tabControlDanhMucHoSo.Font = new System.Drawing.Font("Microsoft Sans Serif", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.tabControlDanhMucHoSo.Location = new System.Drawing.Point(0, 0);
-            this.tabControlDanhMucHoSo.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
+            this.tabControlDanhMucHoSo.Margin = new System.Windows.Forms.Padding(2);
             this.tabControlDanhMucHoSo.Name = "tabControlDanhMucHoSo";
             this.tabControlDanhMucHoSo.SelectedIndex = 0;
             this.tabControlDanhMucHoSo.Size = new System.Drawing.Size(759, 506);
@@ -97,11 +97,11 @@ namespace PDM
             // tabPageNhapLieuHoSo
             // 
             this.tabPageNhapLieuHoSo.Controls.Add(this.groupBoxThongTinHoSo);
-            this.tabPageNhapLieuHoSo.Location = new System.Drawing.Point(4, 23);
-            this.tabPageNhapLieuHoSo.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
+            this.tabPageNhapLieuHoSo.Location = new System.Drawing.Point(4, 24);
+            this.tabPageNhapLieuHoSo.Margin = new System.Windows.Forms.Padding(2);
             this.tabPageNhapLieuHoSo.Name = "tabPageNhapLieuHoSo";
-            this.tabPageNhapLieuHoSo.Padding = new System.Windows.Forms.Padding(2, 2, 2, 2);
-            this.tabPageNhapLieuHoSo.Size = new System.Drawing.Size(751, 479);
+            this.tabPageNhapLieuHoSo.Padding = new System.Windows.Forms.Padding(2);
+            this.tabPageNhapLieuHoSo.Size = new System.Drawing.Size(751, 478);
             this.tabPageNhapLieuHoSo.TabIndex = 0;
             this.tabPageNhapLieuHoSo.Text = "Nhập liệu hồ sơ";
             this.tabPageNhapLieuHoSo.UseVisualStyleBackColor = true;
@@ -132,37 +132,38 @@ namespace PDM
             this.groupBoxThongTinHoSo.Controls.Add(this.labelMaHoSo);
             this.groupBoxThongTinHoSo.Dock = System.Windows.Forms.DockStyle.Fill;
             this.groupBoxThongTinHoSo.Location = new System.Drawing.Point(2, 2);
-            this.groupBoxThongTinHoSo.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
+            this.groupBoxThongTinHoSo.Margin = new System.Windows.Forms.Padding(2);
             this.groupBoxThongTinHoSo.Name = "groupBoxThongTinHoSo";
-            this.groupBoxThongTinHoSo.Padding = new System.Windows.Forms.Padding(2, 2, 2, 2);
-            this.groupBoxThongTinHoSo.Size = new System.Drawing.Size(747, 475);
+            this.groupBoxThongTinHoSo.Padding = new System.Windows.Forms.Padding(2);
+            this.groupBoxThongTinHoSo.Size = new System.Drawing.Size(747, 474);
             this.groupBoxThongTinHoSo.TabIndex = 1;
             this.groupBoxThongTinHoSo.TabStop = false;
             this.groupBoxThongTinHoSo.Text = "Thông tin hồ sơ";
             // 
             // textBoxSoPhienBan
             // 
+            this.textBoxSoPhienBan.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
             this.textBoxSoPhienBan.Location = new System.Drawing.Point(167, 144);
             this.textBoxSoPhienBan.Margin = new System.Windows.Forms.Padding(2, 2, 22, 2);
             this.textBoxSoPhienBan.Name = "textBoxSoPhienBan";
-            this.textBoxSoPhienBan.Size = new System.Drawing.Size(224, 22);
+            this.textBoxSoPhienBan.Size = new System.Drawing.Size(224, 21);
             this.textBoxSoPhienBan.TabIndex = 31;
             // 
             // comboBoxTrangThaiHoSo
             // 
             this.comboBoxTrangThaiHoSo.FormattingEnabled = true;
             this.comboBoxTrangThaiHoSo.Location = new System.Drawing.Point(510, 118);
-            this.comboBoxTrangThaiHoSo.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
+            this.comboBoxTrangThaiHoSo.Margin = new System.Windows.Forms.Padding(2);
             this.comboBoxTrangThaiHoSo.Name = "comboBoxTrangThaiHoSo";
-            this.comboBoxTrangThaiHoSo.Size = new System.Drawing.Size(215, 22);
+            this.comboBoxTrangThaiHoSo.Size = new System.Drawing.Size(215, 23);
             this.comboBoxTrangThaiHoSo.TabIndex = 30;
             // 
             // textBoxTenHoSo
             // 
             this.textBoxTenHoSo.Location = new System.Drawing.Point(167, 92);
-            this.textBoxTenHoSo.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
+            this.textBoxTenHoSo.Margin = new System.Windows.Forms.Padding(2);
             this.textBoxTenHoSo.Name = "textBoxTenHoSo";
-            this.textBoxTenHoSo.Size = new System.Drawing.Size(558, 22);
+            this.textBoxTenHoSo.Size = new System.Drawing.Size(558, 21);
             this.textBoxTenHoSo.TabIndex = 29;
             // 
             // labelThuocVeDuAn
@@ -171,7 +172,7 @@ namespace PDM
             this.labelThuocVeDuAn.Location = new System.Drawing.Point(25, 42);
             this.labelThuocVeDuAn.Margin = new System.Windows.Forms.Padding(22, 24, 8, 8);
             this.labelThuocVeDuAn.Name = "labelThuocVeDuAn";
-            this.labelThuocVeDuAn.Size = new System.Drawing.Size(93, 14);
+            this.labelThuocVeDuAn.Size = new System.Drawing.Size(93, 15);
             this.labelThuocVeDuAn.TabIndex = 28;
             this.labelThuocVeDuAn.Text = "Thuộc về dự án:";
             // 
@@ -179,31 +180,33 @@ namespace PDM
             // 
             this.label1.AutoSize = true;
             this.label1.Location = new System.Drawing.Point(401, 121);
-            this.label1.Margin = new System.Windows.Forms.Padding(8, 8, 8, 8);
+            this.label1.Margin = new System.Windows.Forms.Padding(8);
             this.label1.Name = "label1";
-            this.label1.Size = new System.Drawing.Size(99, 14);
+            this.label1.Size = new System.Drawing.Size(98, 15);
             this.label1.TabIndex = 27;
             this.label1.Text = "Trạng thái hồ sơ:";
             // 
             // buttonHuy
             // 
             this.buttonHuy.Location = new System.Drawing.Point(291, 326);
-            this.buttonHuy.Margin = new System.Windows.Forms.Padding(8, 8, 8, 8);
+            this.buttonHuy.Margin = new System.Windows.Forms.Padding(8);
             this.buttonHuy.Name = "buttonHuy";
             this.buttonHuy.Size = new System.Drawing.Size(112, 41);
             this.buttonHuy.TabIndex = 26;
             this.buttonHuy.Text = "Hủy";
             this.buttonHuy.UseVisualStyleBackColor = true;
+            this.buttonHuy.Click += new System.EventHandler(this.buttonHuy_Click);
             // 
             // buttonThemHoSo
             // 
             this.buttonThemHoSo.Location = new System.Drawing.Point(166, 326);
-            this.buttonThemHoSo.Margin = new System.Windows.Forms.Padding(8, 8, 8, 8);
+            this.buttonThemHoSo.Margin = new System.Windows.Forms.Padding(8);
             this.buttonThemHoSo.Name = "buttonThemHoSo";
             this.buttonThemHoSo.Size = new System.Drawing.Size(112, 41);
             this.buttonThemHoSo.TabIndex = 25;
             this.buttonThemHoSo.Text = "Thêm hồ sơ";
             this.buttonThemHoSo.UseVisualStyleBackColor = true;
+            this.buttonThemHoSo.Click += new System.EventHandler(this.buttonThemHoSo_Click);
             // 
             // textBoxGhiChu
             // 
@@ -224,26 +227,26 @@ namespace PDM
             // dateTimePickerNgayHetHanHoSo
             // 
             this.dateTimePickerNgayHetHanHoSo.Location = new System.Drawing.Point(167, 196);
-            this.dateTimePickerNgayHetHanHoSo.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
+            this.dateTimePickerNgayHetHanHoSo.Margin = new System.Windows.Forms.Padding(2);
             this.dateTimePickerNgayHetHanHoSo.Name = "dateTimePickerNgayHetHanHoSo";
-            this.dateTimePickerNgayHetHanHoSo.Size = new System.Drawing.Size(557, 22);
+            this.dateTimePickerNgayHetHanHoSo.Size = new System.Drawing.Size(557, 21);
             this.dateTimePickerNgayHetHanHoSo.TabIndex = 18;
             // 
             // dateTimePickerNgayPhatHanhHoSo
             // 
             this.dateTimePickerNgayPhatHanhHoSo.Location = new System.Drawing.Point(167, 170);
-            this.dateTimePickerNgayPhatHanhHoSo.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
+            this.dateTimePickerNgayPhatHanhHoSo.Margin = new System.Windows.Forms.Padding(2);
             this.dateTimePickerNgayPhatHanhHoSo.Name = "dateTimePickerNgayPhatHanhHoSo";
-            this.dateTimePickerNgayPhatHanhHoSo.Size = new System.Drawing.Size(557, 22);
+            this.dateTimePickerNgayPhatHanhHoSo.Size = new System.Drawing.Size(557, 21);
             this.dateTimePickerNgayPhatHanhHoSo.TabIndex = 17;
             // 
             // comboBoxLoaiHoSo
             // 
             this.comboBoxLoaiHoSo.FormattingEnabled = true;
             this.comboBoxLoaiHoSo.Location = new System.Drawing.Point(167, 118);
-            this.comboBoxLoaiHoSo.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
+            this.comboBoxLoaiHoSo.Margin = new System.Windows.Forms.Padding(2);
             this.comboBoxLoaiHoSo.Name = "comboBoxLoaiHoSo";
-            this.comboBoxLoaiHoSo.Size = new System.Drawing.Size(224, 22);
+            this.comboBoxLoaiHoSo.Size = new System.Drawing.Size(224, 23);
             this.comboBoxLoaiHoSo.TabIndex = 16;
             // 
             // textBoxThuocVeDuAn
@@ -251,24 +254,24 @@ namespace PDM
             this.textBoxThuocVeDuAn.Location = new System.Drawing.Point(167, 40);
             this.textBoxThuocVeDuAn.Margin = new System.Windows.Forms.Padding(2, 2, 22, 2);
             this.textBoxThuocVeDuAn.Name = "textBoxThuocVeDuAn";
-            this.textBoxThuocVeDuAn.Size = new System.Drawing.Size(558, 22);
+            this.textBoxThuocVeDuAn.Size = new System.Drawing.Size(558, 21);
             this.textBoxThuocVeDuAn.TabIndex = 13;
             // 
             // textBoxMaHoSo
             // 
             this.textBoxMaHoSo.Location = new System.Drawing.Point(167, 66);
-            this.textBoxMaHoSo.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
+            this.textBoxMaHoSo.Margin = new System.Windows.Forms.Padding(2);
             this.textBoxMaHoSo.Name = "textBoxMaHoSo";
-            this.textBoxMaHoSo.Size = new System.Drawing.Size(558, 22);
+            this.textBoxMaHoSo.Size = new System.Drawing.Size(558, 21);
             this.textBoxMaHoSo.TabIndex = 12;
             // 
             // textBSoPhienBan
             // 
             this.textBSoPhienBan.AutoSize = true;
             this.textBSoPhienBan.Location = new System.Drawing.Point(25, 147);
-            this.textBSoPhienBan.Margin = new System.Windows.Forms.Padding(8, 8, 8, 8);
+            this.textBSoPhienBan.Margin = new System.Windows.Forms.Padding(8);
             this.textBSoPhienBan.Name = "textBSoPhienBan";
-            this.textBSoPhienBan.Size = new System.Drawing.Size(81, 14);
+            this.textBSoPhienBan.Size = new System.Drawing.Size(83, 15);
             this.textBSoPhienBan.TabIndex = 10;
             this.textBSoPhienBan.Text = "Số phiên bản:";
             // 
@@ -276,9 +279,9 @@ namespace PDM
             // 
             this.labelGhiChu.AutoSize = true;
             this.labelGhiChu.Location = new System.Drawing.Point(25, 275);
-            this.labelGhiChu.Margin = new System.Windows.Forms.Padding(8, 8, 8, 8);
+            this.labelGhiChu.Margin = new System.Windows.Forms.Padding(8);
             this.labelGhiChu.Name = "labelGhiChu";
-            this.labelGhiChu.Size = new System.Drawing.Size(51, 14);
+            this.labelGhiChu.Size = new System.Drawing.Size(52, 15);
             this.labelGhiChu.TabIndex = 8;
             this.labelGhiChu.Text = "Ghi chú:";
             // 
@@ -286,9 +289,9 @@ namespace PDM
             // 
             this.labelMoTaHoSo.AutoSize = true;
             this.labelMoTaHoSo.Location = new System.Drawing.Point(25, 226);
-            this.labelMoTaHoSo.Margin = new System.Windows.Forms.Padding(8, 8, 8, 8);
+            this.labelMoTaHoSo.Margin = new System.Windows.Forms.Padding(8);
             this.labelMoTaHoSo.Name = "labelMoTaHoSo";
-            this.labelMoTaHoSo.Size = new System.Drawing.Size(74, 14);
+            this.labelMoTaHoSo.Size = new System.Drawing.Size(74, 15);
             this.labelMoTaHoSo.TabIndex = 7;
             this.labelMoTaHoSo.Text = "Mô tả hồ sơ:";
             // 
@@ -296,9 +299,9 @@ namespace PDM
             // 
             this.labelNgayHetHanHoSo.AutoSize = true;
             this.labelNgayHetHanHoSo.Location = new System.Drawing.Point(25, 202);
-            this.labelNgayHetHanHoSo.Margin = new System.Windows.Forms.Padding(8, 8, 8, 8);
+            this.labelNgayHetHanHoSo.Margin = new System.Windows.Forms.Padding(8);
             this.labelNgayHetHanHoSo.Name = "labelNgayHetHanHoSo";
-            this.labelNgayHetHanHoSo.Size = new System.Drawing.Size(116, 14);
+            this.labelNgayHetHanHoSo.Size = new System.Drawing.Size(115, 15);
             this.labelNgayHetHanHoSo.TabIndex = 6;
             this.labelNgayHetHanHoSo.Text = "Ngày hết hạn hồ sơ:";
             // 
@@ -306,9 +309,9 @@ namespace PDM
             // 
             this.labelNgayPhatHanhHoSo.AutoSize = true;
             this.labelNgayPhatHanhHoSo.Location = new System.Drawing.Point(25, 176);
-            this.labelNgayPhatHanhHoSo.Margin = new System.Windows.Forms.Padding(8, 8, 8, 8);
+            this.labelNgayPhatHanhHoSo.Margin = new System.Windows.Forms.Padding(8);
             this.labelNgayPhatHanhHoSo.Name = "labelNgayPhatHanhHoSo";
-            this.labelNgayPhatHanhHoSo.Size = new System.Drawing.Size(131, 14);
+            this.labelNgayPhatHanhHoSo.Size = new System.Drawing.Size(129, 15);
             this.labelNgayPhatHanhHoSo.TabIndex = 5;
             this.labelNgayPhatHanhHoSo.Text = "Ngày phát hành hồ sơ:";
             // 
@@ -316,9 +319,9 @@ namespace PDM
             // 
             this.labelLoaiHoSo.AutoSize = true;
             this.labelLoaiHoSo.Location = new System.Drawing.Point(25, 121);
-            this.labelLoaiHoSo.Margin = new System.Windows.Forms.Padding(8, 8, 8, 8);
+            this.labelLoaiHoSo.Margin = new System.Windows.Forms.Padding(8);
             this.labelLoaiHoSo.Name = "labelLoaiHoSo";
-            this.labelLoaiHoSo.Size = new System.Drawing.Size(66, 14);
+            this.labelLoaiHoSo.Size = new System.Drawing.Size(67, 15);
             this.labelLoaiHoSo.TabIndex = 4;
             this.labelLoaiHoSo.Text = "Loại hồ sơ:";
             // 
@@ -326,9 +329,9 @@ namespace PDM
             // 
             this.labelTenHoSo.AutoSize = true;
             this.labelTenHoSo.Location = new System.Drawing.Point(25, 95);
-            this.labelTenHoSo.Margin = new System.Windows.Forms.Padding(8, 8, 8, 8);
+            this.labelTenHoSo.Margin = new System.Windows.Forms.Padding(8);
             this.labelTenHoSo.Name = "labelTenHoSo";
-            this.labelTenHoSo.Size = new System.Drawing.Size(62, 14);
+            this.labelTenHoSo.Size = new System.Drawing.Size(64, 15);
             this.labelTenHoSo.TabIndex = 3;
             this.labelTenHoSo.Text = "Tên hồ sơ:";
             // 
@@ -338,7 +341,7 @@ namespace PDM
             this.labelMaHoSo.Location = new System.Drawing.Point(25, 69);
             this.labelMaHoSo.Margin = new System.Windows.Forms.Padding(22, 24, 8, 8);
             this.labelMaHoSo.Name = "labelMaHoSo";
-            this.labelMaHoSo.Size = new System.Drawing.Size(60, 14);
+            this.labelMaHoSo.Size = new System.Drawing.Size(61, 15);
             this.labelMaHoSo.TabIndex = 2;
             this.labelMaHoSo.Text = "Mã hồ sơ:";
             // 
@@ -346,11 +349,11 @@ namespace PDM
             // 
             this.tabPageDanhSachHoSo.Controls.Add(this.dataGridViewDanhSachHoSo);
             this.tabPageDanhSachHoSo.Controls.Add(this.toolStripDanhSachHoSo);
-            this.tabPageDanhSachHoSo.Location = new System.Drawing.Point(4, 23);
-            this.tabPageDanhSachHoSo.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
+            this.tabPageDanhSachHoSo.Location = new System.Drawing.Point(4, 24);
+            this.tabPageDanhSachHoSo.Margin = new System.Windows.Forms.Padding(2);
             this.tabPageDanhSachHoSo.Name = "tabPageDanhSachHoSo";
-            this.tabPageDanhSachHoSo.Padding = new System.Windows.Forms.Padding(2, 2, 2, 2);
-            this.tabPageDanhSachHoSo.Size = new System.Drawing.Size(751, 479);
+            this.tabPageDanhSachHoSo.Padding = new System.Windows.Forms.Padding(2);
+            this.tabPageDanhSachHoSo.Size = new System.Drawing.Size(751, 478);
             this.tabPageDanhSachHoSo.TabIndex = 1;
             this.tabPageDanhSachHoSo.Text = "Danh sách hồ sơ";
             this.tabPageDanhSachHoSo.UseVisualStyleBackColor = true;
@@ -377,14 +380,14 @@ namespace PDM
             this.ColumnSoPhienBan,
             this.ColumnMoTa,
             this.ColumnGhiChu});
-            dataGridViewCellStyle2.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleLeft;
-            dataGridViewCellStyle2.BackColor = System.Drawing.SystemColors.Window;
-            dataGridViewCellStyle2.Font = new System.Drawing.Font("Roboto", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            dataGridViewCellStyle2.ForeColor = System.Drawing.SystemColors.ControlText;
-            dataGridViewCellStyle2.SelectionBackColor = System.Drawing.SystemColors.Highlight;
-            dataGridViewCellStyle2.SelectionForeColor = System.Drawing.SystemColors.HighlightText;
-            dataGridViewCellStyle2.WrapMode = System.Windows.Forms.DataGridViewTriState.True;
-            this.dataGridViewDanhSachHoSo.DefaultCellStyle = dataGridViewCellStyle2;
+            dataGridViewCellStyle3.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleLeft;
+            dataGridViewCellStyle3.BackColor = System.Drawing.SystemColors.Window;
+            dataGridViewCellStyle3.Font = new System.Drawing.Font("Microsoft Sans Serif", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            dataGridViewCellStyle3.ForeColor = System.Drawing.SystemColors.ControlText;
+            dataGridViewCellStyle3.SelectionBackColor = System.Drawing.SystemColors.Highlight;
+            dataGridViewCellStyle3.SelectionForeColor = System.Drawing.SystemColors.HighlightText;
+            dataGridViewCellStyle3.WrapMode = System.Windows.Forms.DataGridViewTriState.True;
+            this.dataGridViewDanhSachHoSo.DefaultCellStyle = dataGridViewCellStyle3;
             this.dataGridViewDanhSachHoSo.Dock = System.Windows.Forms.DockStyle.Fill;
             this.dataGridViewDanhSachHoSo.Location = new System.Drawing.Point(2, 29);
             this.dataGridViewDanhSachHoSo.Margin = new System.Windows.Forms.Padding(0);
@@ -392,7 +395,7 @@ namespace PDM
             this.dataGridViewDanhSachHoSo.ReadOnly = true;
             this.dataGridViewDanhSachHoSo.RowHeadersWidth = 30;
             this.dataGridViewDanhSachHoSo.RowHeadersWidthSizeMode = System.Windows.Forms.DataGridViewRowHeadersWidthSizeMode.DisableResizing;
-            this.dataGridViewDanhSachHoSo.Size = new System.Drawing.Size(747, 448);
+            this.dataGridViewDanhSachHoSo.Size = new System.Drawing.Size(747, 447);
             this.dataGridViewDanhSachHoSo.TabIndex = 3;
             // 
             // ColumnMaHoSo

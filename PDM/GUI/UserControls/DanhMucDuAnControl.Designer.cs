@@ -28,7 +28,7 @@
         /// </summary>
         private void InitializeComponent()
         {
-            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle1 = new System.Windows.Forms.DataGridViewCellStyle();
+            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle2 = new System.Windows.Forms.DataGridViewCellStyle();
             System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(DanhMucDuAnControl));
             this.tabControlDanhMucDuAn = new System.Windows.Forms.TabControl();
             this.tabPageNhapLieuDuAn = new System.Windows.Forms.TabPage();
@@ -37,8 +37,8 @@
             this.labelTrangThaiGiaiDoan = new System.Windows.Forms.Label();
             this.buttonHuy = new System.Windows.Forms.Button();
             this.buttonThemDuAn = new System.Windows.Forms.Button();
-            this.dateTimeNgayKetThucGiaiDoan = new System.Windows.Forms.DateTimePicker();
-            this.dateTimePickeNgayBatDauGiaiDoan = new System.Windows.Forms.DateTimePicker();
+            this.dateTimePickerNgayKetThucGiaiDoan = new System.Windows.Forms.DateTimePicker();
+            this.dateTimePickerNgayBatDauGiaiDoan = new System.Windows.Forms.DateTimePicker();
             this.labelNgayKetThucGiaiDoan = new System.Windows.Forms.Label();
             this.labelNgayBatDauGiaiDoan = new System.Windows.Forms.Label();
             this.textBoxGhiChu = new System.Windows.Forms.TextBox();
@@ -83,7 +83,7 @@
             this.tabControlDanhMucDuAn.Controls.Add(this.tabPageNhapLieuDuAn);
             this.tabControlDanhMucDuAn.Controls.Add(this.tabPageDanhSachDuAn);
             this.tabControlDanhMucDuAn.Dock = System.Windows.Forms.DockStyle.Fill;
-            this.tabControlDanhMucDuAn.Font = new System.Drawing.Font("Roboto", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.tabControlDanhMucDuAn.Font = new System.Drawing.Font("Microsoft Sans Serif", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.tabControlDanhMucDuAn.Location = new System.Drawing.Point(0, 0);
             this.tabControlDanhMucDuAn.Margin = new System.Windows.Forms.Padding(0);
             this.tabControlDanhMucDuAn.Name = "tabControlDanhMucDuAn";
@@ -94,11 +94,11 @@
             // tabPageNhapLieuDuAn
             // 
             this.tabPageNhapLieuDuAn.Controls.Add(this.groupBoxThongTinDuAn);
-            this.tabPageNhapLieuDuAn.Location = new System.Drawing.Point(4, 23);
+            this.tabPageNhapLieuDuAn.Location = new System.Drawing.Point(4, 24);
             this.tabPageNhapLieuDuAn.Margin = new System.Windows.Forms.Padding(2);
             this.tabPageNhapLieuDuAn.Name = "tabPageNhapLieuDuAn";
             this.tabPageNhapLieuDuAn.Padding = new System.Windows.Forms.Padding(2);
-            this.tabPageNhapLieuDuAn.Size = new System.Drawing.Size(751, 479);
+            this.tabPageNhapLieuDuAn.Size = new System.Drawing.Size(751, 478);
             this.tabPageNhapLieuDuAn.TabIndex = 0;
             this.tabPageNhapLieuDuAn.Text = "Nhập liệu dự án";
             this.tabPageNhapLieuDuAn.UseVisualStyleBackColor = true;
@@ -109,8 +109,8 @@
             this.groupBoxThongTinDuAn.Controls.Add(this.labelTrangThaiGiaiDoan);
             this.groupBoxThongTinDuAn.Controls.Add(this.buttonHuy);
             this.groupBoxThongTinDuAn.Controls.Add(this.buttonThemDuAn);
-            this.groupBoxThongTinDuAn.Controls.Add(this.dateTimeNgayKetThucGiaiDoan);
-            this.groupBoxThongTinDuAn.Controls.Add(this.dateTimePickeNgayBatDauGiaiDoan);
+            this.groupBoxThongTinDuAn.Controls.Add(this.dateTimePickerNgayKetThucGiaiDoan);
+            this.groupBoxThongTinDuAn.Controls.Add(this.dateTimePickerNgayBatDauGiaiDoan);
             this.groupBoxThongTinDuAn.Controls.Add(this.labelNgayKetThucGiaiDoan);
             this.groupBoxThongTinDuAn.Controls.Add(this.labelNgayBatDauGiaiDoan);
             this.groupBoxThongTinDuAn.Controls.Add(this.textBoxGhiChu);
@@ -134,7 +134,7 @@
             this.groupBoxThongTinDuAn.Margin = new System.Windows.Forms.Padding(2);
             this.groupBoxThongTinDuAn.Name = "groupBoxThongTinDuAn";
             this.groupBoxThongTinDuAn.Padding = new System.Windows.Forms.Padding(2);
-            this.groupBoxThongTinDuAn.Size = new System.Drawing.Size(747, 475);
+            this.groupBoxThongTinDuAn.Size = new System.Drawing.Size(747, 474);
             this.groupBoxThongTinDuAn.TabIndex = 0;
             this.groupBoxThongTinDuAn.TabStop = false;
             this.groupBoxThongTinDuAn.Text = "Thông tin dự án";
@@ -144,7 +144,7 @@
             this.comboBoxTrangThaiGiaiDoan.FormattingEnabled = true;
             this.comboBoxTrangThaiGiaiDoan.Location = new System.Drawing.Point(301, 208);
             this.comboBoxTrangThaiGiaiDoan.Name = "comboBoxTrangThaiGiaiDoan";
-            this.comboBoxTrangThaiGiaiDoan.Size = new System.Drawing.Size(424, 22);
+            this.comboBoxTrangThaiGiaiDoan.Size = new System.Drawing.Size(424, 23);
             this.comboBoxTrangThaiGiaiDoan.TabIndex = 28;
             // 
             // labelTrangThaiGiaiDoan
@@ -153,7 +153,7 @@
             this.labelTrangThaiGiaiDoan.Location = new System.Drawing.Point(151, 211);
             this.labelTrangThaiGiaiDoan.Margin = new System.Windows.Forms.Padding(8);
             this.labelTrangThaiGiaiDoan.Name = "labelTrangThaiGiaiDoan";
-            this.labelTrangThaiGiaiDoan.Size = new System.Drawing.Size(120, 14);
+            this.labelTrangThaiGiaiDoan.Size = new System.Drawing.Size(119, 15);
             this.labelTrangThaiGiaiDoan.TabIndex = 27;
             this.labelTrangThaiGiaiDoan.Text = "Trạng thái giai đoạn:";
             // 
@@ -166,6 +166,7 @@
             this.buttonHuy.TabIndex = 26;
             this.buttonHuy.Text = "Hủy";
             this.buttonHuy.UseVisualStyleBackColor = true;
+            this.buttonHuy.Click += new System.EventHandler(this.buttonHuy_Click);
             // 
             // buttonThemDuAn
             // 
@@ -176,20 +177,21 @@
             this.buttonThemDuAn.TabIndex = 25;
             this.buttonThemDuAn.Text = "Thêm dự án";
             this.buttonThemDuAn.UseVisualStyleBackColor = true;
+            this.buttonThemDuAn.Click += new System.EventHandler(this.buttonThemDuAn_Click);
             // 
-            // dateTimeNgayKetThucGiaiDoan
+            // dateTimePickerNgayKetThucGiaiDoan
             // 
-            this.dateTimeNgayKetThucGiaiDoan.Location = new System.Drawing.Point(301, 264);
-            this.dateTimeNgayKetThucGiaiDoan.Name = "dateTimeNgayKetThucGiaiDoan";
-            this.dateTimeNgayKetThucGiaiDoan.Size = new System.Drawing.Size(424, 22);
-            this.dateTimeNgayKetThucGiaiDoan.TabIndex = 24;
+            this.dateTimePickerNgayKetThucGiaiDoan.Location = new System.Drawing.Point(301, 264);
+            this.dateTimePickerNgayKetThucGiaiDoan.Name = "dateTimePickerNgayKetThucGiaiDoan";
+            this.dateTimePickerNgayKetThucGiaiDoan.Size = new System.Drawing.Size(424, 21);
+            this.dateTimePickerNgayKetThucGiaiDoan.TabIndex = 24;
             // 
-            // dateTimePickeNgayBatDauGiaiDoan
+            // dateTimePickerNgayBatDauGiaiDoan
             // 
-            this.dateTimePickeNgayBatDauGiaiDoan.Location = new System.Drawing.Point(301, 236);
-            this.dateTimePickeNgayBatDauGiaiDoan.Name = "dateTimePickeNgayBatDauGiaiDoan";
-            this.dateTimePickeNgayBatDauGiaiDoan.Size = new System.Drawing.Size(424, 22);
-            this.dateTimePickeNgayBatDauGiaiDoan.TabIndex = 23;
+            this.dateTimePickerNgayBatDauGiaiDoan.Location = new System.Drawing.Point(301, 236);
+            this.dateTimePickerNgayBatDauGiaiDoan.Name = "dateTimePickerNgayBatDauGiaiDoan";
+            this.dateTimePickerNgayBatDauGiaiDoan.Size = new System.Drawing.Size(424, 21);
+            this.dateTimePickerNgayBatDauGiaiDoan.TabIndex = 23;
             // 
             // labelNgayKetThucGiaiDoan
             // 
@@ -197,7 +199,7 @@
             this.labelNgayKetThucGiaiDoan.Location = new System.Drawing.Point(151, 270);
             this.labelNgayKetThucGiaiDoan.Margin = new System.Windows.Forms.Padding(8);
             this.labelNgayKetThucGiaiDoan.Name = "labelNgayKetThucGiaiDoan";
-            this.labelNgayKetThucGiaiDoan.Size = new System.Drawing.Size(139, 14);
+            this.labelNgayKetThucGiaiDoan.Size = new System.Drawing.Size(137, 15);
             this.labelNgayKetThucGiaiDoan.TabIndex = 22;
             this.labelNgayKetThucGiaiDoan.Text = "Ngày kết thúc giai đoạn:";
             // 
@@ -207,7 +209,7 @@
             this.labelNgayBatDauGiaiDoan.Location = new System.Drawing.Point(151, 242);
             this.labelNgayBatDauGiaiDoan.Margin = new System.Windows.Forms.Padding(8);
             this.labelNgayBatDauGiaiDoan.Name = "labelNgayBatDauGiaiDoan";
-            this.labelNgayBatDauGiaiDoan.Size = new System.Drawing.Size(138, 14);
+            this.labelNgayBatDauGiaiDoan.Size = new System.Drawing.Size(136, 15);
             this.labelNgayBatDauGiaiDoan.TabIndex = 21;
             this.labelNgayBatDauGiaiDoan.Text = "Ngày bắt đầu giai đoạn:";
             // 
@@ -231,14 +233,14 @@
             // 
             this.dateTimePickerNgayKetThucDuAn.Location = new System.Drawing.Point(154, 152);
             this.dateTimePickerNgayKetThucDuAn.Name = "dateTimePickerNgayKetThucDuAn";
-            this.dateTimePickerNgayKetThucDuAn.Size = new System.Drawing.Size(571, 22);
+            this.dateTimePickerNgayKetThucDuAn.Size = new System.Drawing.Size(571, 21);
             this.dateTimePickerNgayKetThucDuAn.TabIndex = 18;
             // 
             // dateTimePickerNgayBatDauDuAn
             // 
             this.dateTimePickerNgayBatDauDuAn.Location = new System.Drawing.Point(154, 124);
             this.dateTimePickerNgayBatDauDuAn.Name = "dateTimePickerNgayBatDauDuAn";
-            this.dateTimePickerNgayBatDauDuAn.Size = new System.Drawing.Size(571, 22);
+            this.dateTimePickerNgayBatDauDuAn.Size = new System.Drawing.Size(571, 21);
             this.dateTimePickerNgayBatDauDuAn.TabIndex = 17;
             // 
             // comboBoxGiaiDoanDuAn
@@ -246,7 +248,7 @@
             this.comboBoxGiaiDoanDuAn.FormattingEnabled = true;
             this.comboBoxGiaiDoanDuAn.Location = new System.Drawing.Point(154, 180);
             this.comboBoxGiaiDoanDuAn.Name = "comboBoxGiaiDoanDuAn";
-            this.comboBoxGiaiDoanDuAn.Size = new System.Drawing.Size(571, 22);
+            this.comboBoxGiaiDoanDuAn.Size = new System.Drawing.Size(571, 23);
             this.comboBoxGiaiDoanDuAn.TabIndex = 16;
             // 
             // comboBoxTrangThaiDuAn
@@ -254,21 +256,21 @@
             this.comboBoxTrangThaiDuAn.FormattingEnabled = true;
             this.comboBoxTrangThaiDuAn.Location = new System.Drawing.Point(154, 96);
             this.comboBoxTrangThaiDuAn.Name = "comboBoxTrangThaiDuAn";
-            this.comboBoxTrangThaiDuAn.Size = new System.Drawing.Size(571, 22);
+            this.comboBoxTrangThaiDuAn.Size = new System.Drawing.Size(571, 23);
             this.comboBoxTrangThaiDuAn.TabIndex = 14;
             // 
             // textBoxMaDuAn
             // 
             this.textBoxMaDuAn.Location = new System.Drawing.Point(154, 40);
             this.textBoxMaDuAn.Name = "textBoxMaDuAn";
-            this.textBoxMaDuAn.Size = new System.Drawing.Size(571, 22);
+            this.textBoxMaDuAn.Size = new System.Drawing.Size(571, 21);
             this.textBoxMaDuAn.TabIndex = 13;
             // 
             // textBoxTenDuAn
             // 
             this.textBoxTenDuAn.Location = new System.Drawing.Point(154, 68);
             this.textBoxTenDuAn.Name = "textBoxTenDuAn";
-            this.textBoxTenDuAn.Size = new System.Drawing.Size(571, 22);
+            this.textBoxTenDuAn.Size = new System.Drawing.Size(571, 21);
             this.textBoxTenDuAn.TabIndex = 12;
             // 
             // labelGiaiDoanDuAn
@@ -277,7 +279,7 @@
             this.labelGiaiDoanDuAn.Location = new System.Drawing.Point(25, 183);
             this.labelGiaiDoanDuAn.Margin = new System.Windows.Forms.Padding(8);
             this.labelGiaiDoanDuAn.Name = "labelGiaiDoanDuAn";
-            this.labelGiaiDoanDuAn.Size = new System.Drawing.Size(96, 14);
+            this.labelGiaiDoanDuAn.Size = new System.Drawing.Size(97, 15);
             this.labelGiaiDoanDuAn.TabIndex = 10;
             this.labelGiaiDoanDuAn.Text = "Giai đoạn dự án:";
             // 
@@ -287,7 +289,7 @@
             this.labelGhiChu.Location = new System.Drawing.Point(25, 344);
             this.labelGhiChu.Margin = new System.Windows.Forms.Padding(8);
             this.labelGhiChu.Name = "labelGhiChu";
-            this.labelGhiChu.Size = new System.Drawing.Size(51, 14);
+            this.labelGhiChu.Size = new System.Drawing.Size(52, 15);
             this.labelGhiChu.TabIndex = 8;
             this.labelGhiChu.Text = "Ghi chú:";
             // 
@@ -297,7 +299,7 @@
             this.labelMoTaDuAn.Location = new System.Drawing.Point(25, 295);
             this.labelMoTaDuAn.Margin = new System.Windows.Forms.Padding(8);
             this.labelMoTaDuAn.Name = "labelMoTaDuAn";
-            this.labelMoTaDuAn.Size = new System.Drawing.Size(75, 14);
+            this.labelMoTaDuAn.Size = new System.Drawing.Size(75, 15);
             this.labelMoTaDuAn.TabIndex = 7;
             this.labelMoTaDuAn.Text = "Mô tả dự án:";
             // 
@@ -307,7 +309,7 @@
             this.labelNgayKetThucDuAn.Location = new System.Drawing.Point(25, 158);
             this.labelNgayKetThucDuAn.Margin = new System.Windows.Forms.Padding(8);
             this.labelNgayKetThucDuAn.Name = "labelNgayKetThucDuAn";
-            this.labelNgayKetThucDuAn.Size = new System.Drawing.Size(119, 14);
+            this.labelNgayKetThucDuAn.Size = new System.Drawing.Size(117, 15);
             this.labelNgayKetThucDuAn.TabIndex = 6;
             this.labelNgayKetThucDuAn.Text = "Ngày kết thúc dự án:";
             // 
@@ -317,7 +319,7 @@
             this.labelNgayBatDauDuAn.Location = new System.Drawing.Point(25, 130);
             this.labelNgayBatDauDuAn.Margin = new System.Windows.Forms.Padding(8);
             this.labelNgayBatDauDuAn.Name = "labelNgayBatDauDuAn";
-            this.labelNgayBatDauDuAn.Size = new System.Drawing.Size(118, 14);
+            this.labelNgayBatDauDuAn.Size = new System.Drawing.Size(116, 15);
             this.labelNgayBatDauDuAn.TabIndex = 5;
             this.labelNgayBatDauDuAn.Text = "Ngày bắt đầu dự án:";
             // 
@@ -327,7 +329,7 @@
             this.labelTrangThaiDuAn.Location = new System.Drawing.Point(25, 99);
             this.labelTrangThaiDuAn.Margin = new System.Windows.Forms.Padding(8);
             this.labelTrangThaiDuAn.Name = "labelTrangThaiDuAn";
-            this.labelTrangThaiDuAn.Size = new System.Drawing.Size(100, 14);
+            this.labelTrangThaiDuAn.Size = new System.Drawing.Size(99, 15);
             this.labelTrangThaiDuAn.TabIndex = 4;
             this.labelTrangThaiDuAn.Text = "Trạng thái dự án:";
             // 
@@ -337,7 +339,7 @@
             this.labelTenDuAn.Location = new System.Drawing.Point(25, 71);
             this.labelTenDuAn.Margin = new System.Windows.Forms.Padding(8);
             this.labelTenDuAn.Name = "labelTenDuAn";
-            this.labelTenDuAn.Size = new System.Drawing.Size(63, 14);
+            this.labelTenDuAn.Size = new System.Drawing.Size(65, 15);
             this.labelTenDuAn.TabIndex = 3;
             this.labelTenDuAn.Text = "Tên dự án:";
             // 
@@ -347,7 +349,7 @@
             this.labelMaDuAn.Location = new System.Drawing.Point(27, 43);
             this.labelMaDuAn.Margin = new System.Windows.Forms.Padding(22, 24, 8, 8);
             this.labelMaDuAn.Name = "labelMaDuAn";
-            this.labelMaDuAn.Size = new System.Drawing.Size(61, 14);
+            this.labelMaDuAn.Size = new System.Drawing.Size(62, 15);
             this.labelMaDuAn.TabIndex = 2;
             this.labelMaDuAn.Text = "Mã dự án:";
             // 
@@ -355,11 +357,11 @@
             // 
             this.tabPageDanhSachDuAn.Controls.Add(this.dataGridViewDanhSachDuAn);
             this.tabPageDanhSachDuAn.Controls.Add(this.toolStripDanhSachDuAn);
-            this.tabPageDanhSachDuAn.Location = new System.Drawing.Point(4, 23);
+            this.tabPageDanhSachDuAn.Location = new System.Drawing.Point(4, 24);
             this.tabPageDanhSachDuAn.Margin = new System.Windows.Forms.Padding(2);
             this.tabPageDanhSachDuAn.Name = "tabPageDanhSachDuAn";
             this.tabPageDanhSachDuAn.Padding = new System.Windows.Forms.Padding(2);
-            this.tabPageDanhSachDuAn.Size = new System.Drawing.Size(751, 479);
+            this.tabPageDanhSachDuAn.Size = new System.Drawing.Size(751, 478);
             this.tabPageDanhSachDuAn.TabIndex = 1;
             this.tabPageDanhSachDuAn.Text = "Danh sách dự án";
             this.tabPageDanhSachDuAn.UseVisualStyleBackColor = true;
@@ -382,14 +384,14 @@
             this.ColumnNgayKetThuc,
             this.ColumnMoTa,
             this.ColumnGhiChu});
-            dataGridViewCellStyle1.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleLeft;
-            dataGridViewCellStyle1.BackColor = System.Drawing.SystemColors.Window;
-            dataGridViewCellStyle1.Font = new System.Drawing.Font("Roboto", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            dataGridViewCellStyle1.ForeColor = System.Drawing.SystemColors.ControlText;
-            dataGridViewCellStyle1.SelectionBackColor = System.Drawing.SystemColors.Highlight;
-            dataGridViewCellStyle1.SelectionForeColor = System.Drawing.SystemColors.HighlightText;
-            dataGridViewCellStyle1.WrapMode = System.Windows.Forms.DataGridViewTriState.True;
-            this.dataGridViewDanhSachDuAn.DefaultCellStyle = dataGridViewCellStyle1;
+            dataGridViewCellStyle2.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleLeft;
+            dataGridViewCellStyle2.BackColor = System.Drawing.SystemColors.Window;
+            dataGridViewCellStyle2.Font = new System.Drawing.Font("Microsoft Sans Serif", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            dataGridViewCellStyle2.ForeColor = System.Drawing.SystemColors.ControlText;
+            dataGridViewCellStyle2.SelectionBackColor = System.Drawing.SystemColors.Highlight;
+            dataGridViewCellStyle2.SelectionForeColor = System.Drawing.SystemColors.HighlightText;
+            dataGridViewCellStyle2.WrapMode = System.Windows.Forms.DataGridViewTriState.True;
+            this.dataGridViewDanhSachDuAn.DefaultCellStyle = dataGridViewCellStyle2;
             this.dataGridViewDanhSachDuAn.Dock = System.Windows.Forms.DockStyle.Fill;
             this.dataGridViewDanhSachDuAn.Location = new System.Drawing.Point(2, 29);
             this.dataGridViewDanhSachDuAn.Margin = new System.Windows.Forms.Padding(0);
@@ -397,7 +399,7 @@
             this.dataGridViewDanhSachDuAn.ReadOnly = true;
             this.dataGridViewDanhSachDuAn.RowHeadersWidth = 30;
             this.dataGridViewDanhSachDuAn.RowHeadersWidthSizeMode = System.Windows.Forms.DataGridViewRowHeadersWidthSizeMode.DisableResizing;
-            this.dataGridViewDanhSachDuAn.Size = new System.Drawing.Size(747, 448);
+            this.dataGridViewDanhSachDuAn.Size = new System.Drawing.Size(747, 447);
             this.dataGridViewDanhSachDuAn.TabIndex = 2;
             // 
             // ColumnMaDuAn
@@ -560,8 +562,8 @@
         private System.Windows.Forms.TextBox textBoxGhiChu;
         private System.Windows.Forms.Label labelNgayBatDauGiaiDoan;
         private System.Windows.Forms.Label labelNgayKetThucGiaiDoan;
-        private System.Windows.Forms.DateTimePicker dateTimePickeNgayBatDauGiaiDoan;
-        private System.Windows.Forms.DateTimePicker dateTimeNgayKetThucGiaiDoan;
+        private System.Windows.Forms.DateTimePicker dateTimePickerNgayBatDauGiaiDoan;
+        private System.Windows.Forms.DateTimePicker dateTimePickerNgayKetThucGiaiDoan;
         private System.Windows.Forms.Button buttonThemDuAn;
         private System.Windows.Forms.Button buttonHuy;
         private System.Windows.Forms.Label labelTrangThaiGiaiDoan;

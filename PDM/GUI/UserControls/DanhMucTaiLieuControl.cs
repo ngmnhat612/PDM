@@ -159,5 +159,10 @@ namespace PDM
                 );
             }
         }
+
+        private void buttonHuy_Click(object sender, EventArgs e)
+        {
+            this.Dispose();
+        }
     }
 }

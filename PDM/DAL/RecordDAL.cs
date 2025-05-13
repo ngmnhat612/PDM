@@ -42,5 +42,28 @@ namespace PDM.DAL
 
             return list;
         }
+        // Thêm hồ sơ mới
+        public static bool AddRecord(int userID, string recordCode, string recordName, int recordTypeID, int projectID, string recordStatus, DateTime recordCreationDate, DateTime recordReleaseDate, DateTime recordExpiryDate, int recordVersion, string recordDescription, string recordNote)
+        {
+            using (SqlConnection con = Database.GetConnection())
+            using (SqlCommand cmd = new SqlCommand("sp_AddRecord", con))
+            {
+                cmd.CommandType = CommandType.StoredProcedure;
+                cmd.Parameters.AddWithValue("@UserID", userID);
+                cmd.Parameters.AddWithValue("@RecordCode", recordCode);
+                cmd.Parameters.AddWithValue("@RecordName", recordName);
+                cmd.Parameters.AddWithValue("@RecordTypeID", recordTypeID);
+                cmd.Parameters.AddWithValue("@ProjectID", projectID);
+                cmd.Parameters.AddWithValue("@RecordStatus", recordStatus);
+                cmd.Parameters.AddWithValue("@RecordCreationDate", recordCreationDate);
+                cmd.Parameters.AddWithValue("@RecordReleaseDate", (object)recordReleaseDate ?? DBNull.Value);
+                cmd.Parameters.AddWithValue("@RecordExpiryDate", (object)recordExpiryDate ?? DBNull.Value);
+                cmd.Parameters.AddWithValue("@RecordVersion", recordVersion);
+                cmd.Parameters.AddWithValue("@RecordDescription", (object)recordDescription ?? DBNull.Value);
+                cmd.Parameters.AddWithValue("@RecordNote", (object)recordNote ?? DBNull.Value);
+                con.Open();
+                return cmd.ExecuteNonQuery() > 0;
+            }
+        }
     }
 }

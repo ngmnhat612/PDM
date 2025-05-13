@@ -240,6 +240,7 @@
       <DependentUpon>ThietLapQuyTrinhPheDuyetControl.cs</DependentUpon>
     </Compile>
     <Compile Include="Session\CurrentUser.cs" />
+    <Compile Include="Session\EmailHandling.cs" />
     <Compile Include="Session\ForgotPassword.cs" />
     <Compile Include="Session\SessionManager.cs" />
     <EmbeddedResource Include="GUI\UserControls\DanhMucDuAnControl.resx">
